@@ -1,0 +1,30 @@
+# Nmap 7.94SVN scan initiated Wed Dec 30 22:25:58 2026 as: nmap -p 80,443 --script http-enum,http-title,http-server-header,ssl-cert,http-git -oN /opt/lab/report/raw/t5_nse_web.txt 10.10.20.10
+Nmap scan report for 10.10.20.10
+Host is up (0.000033s latency).
+
+PORT    STATE SERVICE
+80/tcp  open  http
+|_http-title: SentryCare Patient Portal
+|_http-server-header: Apache/2.4.58 (Ubuntu)
+| http-enum: 
+|   /login.php: Possible admin folder
+|   /backup/: Backup folder w/ directory listing
+|_  /docs/: Potentially interesting directory w/ listing on 'apache/2.4.58 (ubuntu)'
+443/tcp open  https
+|_http-server-header: Apache/2.4.58 (Ubuntu)
+| ssl-cert: Subject: commonName=portal.sentrycare.lab
+| Issuer: commonName=portal.sentrycare.lab
+| Public Key type: rsa
+| Public Key bits: 2048
+| Signature Algorithm: sha256WithRSAEncryption
+| Not valid before: 2026-12-30T16:32:26
+| Not valid after:  2027-01-29T16:32:26
+| MD5:   1cac:8fdc:c5e8:e507:30b0:96b2:f171:3b74
+|_SHA-1: 269d:db7e:5825:28bd:88d6:2093:8900:c666:872d:fa61
+|_http-title: SentryCare Patient Portal
+| http-enum: 
+|   /login.php: Possible admin folder
+|   /backup/: Backup folder w/ directory listing
+|_  /docs/: Potentially interesting directory w/ listing on 'apache/2.4.58 (ubuntu)'
+
+# Nmap done at Wed Dec 30 22:26:13 2026 -- 1 IP address (1 host up) scanned in 14.26 seconds

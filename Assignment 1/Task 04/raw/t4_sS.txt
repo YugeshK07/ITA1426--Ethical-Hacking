@@ -1,0 +1,33 @@
+# Nmap 7.94SVN scan initiated Wed Dec 30 22:05:35 2026 as: nmap -sS -p- --reason -oN /opt/lab/report/raw/t4_sS.txt 10.10.10.10 10.10.10.20 10.10.20.10 10.10.20.20
+Nmap scan report for 10.10.10.10
+Host is up, received arp-response (0.0000010s latency).
+Not shown: 65531 closed tcp ports (reset)
+PORT     STATE SERVICE    REASON
+21/tcp   open  ftp        syn-ack ttl 64
+22/tcp   open  ssh        syn-ack ttl 64
+199/tcp  open  smux       syn-ack ttl 64
+8080/tcp open  http-proxy syn-ack ttl 64
+MAC Address: 82:DE:B7:0A:37:A6 (Unknown)
+
+Nmap scan report for 10.10.10.20
+Host is up, received arp-response (0.0000010s latency).
+Not shown: 65533 closed tcp ports (reset)
+PORT    STATE SERVICE      REASON
+139/tcp open  netbios-ssn  syn-ack ttl 64
+445/tcp open  microsoft-ds syn-ack ttl 64
+MAC Address: 62:6F:24:EF:4B:0D (Unknown)
+
+Nmap scan report for 10.10.20.10
+Host is up, received echo-reply ttl 63 (0.0000020s latency).
+Not shown: 65533 closed tcp ports (reset)
+PORT    STATE SERVICE REASON
+80/tcp  open  http    syn-ack ttl 63
+443/tcp open  https   syn-ack ttl 63
+
+Nmap scan report for 10.10.20.20
+Host is up, received echo-reply ttl 63 (0.0000020s latency).
+Not shown: 65534 closed tcp ports (reset)
+PORT   STATE SERVICE REASON
+53/tcp open  domain  syn-ack ttl 63
+
+# Nmap done at Wed Dec 30 22:06:03 2026 -- 4 IP addresses (4 hosts up) scanned in 27.68 seconds

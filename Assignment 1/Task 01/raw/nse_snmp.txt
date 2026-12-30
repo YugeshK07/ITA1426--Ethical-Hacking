@@ -1,0 +1,34 @@
+# Nmap 7.94SVN scan initiated Wed Dec 30 23:41:43 2026 as: nmap -sU -p 161 --script snmp-info -iL /opt/lab/report/raw/pipeline/hosts.txt -oN /opt/lab/report/raw/pipeline/nse_snmp.txt
+Nmap scan report for 10.10.10.10
+Host is up (0.00012s latency).
+
+PORT    STATE SERVICE
+161/udp open  snmp
+| snmp-info: 
+|   enterprise: net-snmp
+|   engineIDFormat: unknown
+|   engineIDData: 43ca621b1432356b00000000
+|   snmpEngineBoots: 1
+|_  snmpEngineTime: 1h39m50s
+MAC Address: 82:DE:B7:0A:37:A6 (Unknown)
+
+Nmap scan report for 10.10.10.20
+Host is up (0.000073s latency).
+
+PORT    STATE  SERVICE
+161/udp closed snmp
+MAC Address: 62:6F:24:EF:4B:0D (Unknown)
+
+Nmap scan report for 10.10.20.10
+Host is up (0.000021s latency).
+
+PORT    STATE  SERVICE
+161/udp closed snmp
+
+Nmap scan report for 10.10.20.20
+Host is up (0.000081s latency).
+
+PORT    STATE  SERVICE
+161/udp closed snmp
+
+# Nmap done at Wed Dec 30 23:42:10 2026 -- 4 IP addresses (4 hosts up) scanned in 26.57 seconds

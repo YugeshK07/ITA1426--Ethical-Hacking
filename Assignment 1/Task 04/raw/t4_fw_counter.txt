@@ -1,0 +1,4 @@
+Chain INPUT (policy ACCEPT 133K packets, 6906K bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+    3   132 LOG        6    --  *      *       0.0.0.0/0            0.0.0.0/0            tcp flags:0x17/0x02 LOG flags 0 level 4 prefix "FW-SYN "
+    3   132            6    --  *      *       0.0.0.0/0            0.0.0.0/0            tcp flags:0x17/0x02

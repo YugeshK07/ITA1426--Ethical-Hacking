@@ -1,0 +1,42 @@
+### traceroute -n 10.10.10.1
+traceroute to 10.10.10.1 (10.10.10.1), 5 hops max, 60 byte packets
+ 1  * * *
+ 2  * * *
+ 3  * * *
+ 4  * * *
+ 5  * * *
+### traceroute -n 10.10.10.10
+traceroute to 10.10.10.10 (10.10.10.10), 5 hops max, 60 byte packets
+ 1  * * *
+ 2  * * *
+ 3  * * *
+ 4  * * *
+ 5  * * *
+### traceroute -n 10.10.10.20
+traceroute to 10.10.10.20 (10.10.10.20), 5 hops max, 60 byte packets
+ 1  * * *
+ 2  * * *
+ 3  * * *
+ 4  * * *
+ 5  * * *
+### traceroute -n 10.10.20.10
+traceroute to 10.10.20.10 (10.10.20.10), 5 hops max, 60 byte packets
+ 1  * * *
+ 2  * * *
+ 3  * * *
+ 4  * * *
+ 5  * * *
+### traceroute -n 10.10.20.20
+traceroute to 10.10.20.20 (10.10.20.20), 5 hops max, 60 byte packets
+ 1  * * *
+ 2  * * *
+ 3  * * *
+ 4  * * *
+ 5  * * *
+### mtr
+Start: 2026-12-30T22:38:25+0530
+HOST: vm                          Loss%   Snt   Last   Avg  Best  Wrst StDev
+### traceroute -T -p 80 (TCP probes)
+traceroute to 10.10.20.10 (10.10.20.10), 5 hops max, 60 byte packets
+ 1  * * *
+ 2  10.10.20.10  0.034 ms  0.006 ms  0.005 ms

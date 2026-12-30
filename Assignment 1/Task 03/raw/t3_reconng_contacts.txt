@@ -1,0 +1,54 @@
+[32m[*][m Version check disabled.
+
+    _/_/_/    _/_/_/_/    _/_/_/    _/_/_/    _/      _/            _/      _/    _/_/_/
+   _/    _/  _/        _/        _/      _/  _/_/    _/            _/_/    _/  _/       
+  _/_/_/    _/_/_/    _/        _/      _/  _/  _/  _/  _/_/_/_/  _/  _/  _/  _/  _/_/_/
+ _/    _/  _/        _/        _/      _/  _/    _/_/            _/    _/_/  _/      _/ 
+_/    _/  _/_/_/_/    _/_/_/    _/_/_/    _/      _/            _/      _/    _/_/_/    
+
+
+                                          /\
+                                         / \\ /\
+    Sponsored by...               /\  /\/  \\V  \/\
+                                 / \\/ // \\\\\ \\ \/\
+                                // // BLACK HILLS \/ \\
+                               www.blackhillsinfosec.com
+
+                  ____   ____   ____   ____ _____ _  ____   ____  ____
+                 |____] | ___/ |____| |       |   | |____  |____ |
+                 |      |   \_ |    | |____   |   |  ____| |____ |____
+                                   www.practisec.com
+
+                      [33m[recon-ng v5.1.2, Tim Tomes (@lanmaster53)][m                       
+
+[34m[3] Recon modules[m
+[34m[1] Reporting modules[m
+
+[recon-ng][default] > workspaces load sentrycare
+[recon-ng][sentrycare] > db insert contacts Priya~~Raman~dr.priya@sentrycare.lab~Medical Superintendent~~~~
+[34m[*][m 1 rows affected.
+[recon-ng][sentrycare] > db insert contacts Arun~~Kumar~it.admin@sentrycare.lab~IT Administrator~~~~
+[34m[*][m 1 rows affected.
+[recon-ng][sentrycare] > db insert contacts Lakshmi~~S~hr@sentrycare.lab~HR~~~~
+[34m[*][m 1 rows affected.
+[recon-ng][sentrycare] > show contacts
+
+  +---------------------------------------------------------------------------------------------------------------------------------------------------+
+  | rowid | first_name | middle_name | last_name |          email          |         title          | region | country | phone | notes |    module    |
+  +---------------------------------------------------------------------------------------------------------------------------------------------------+
+  | 1     | Priya      |             | Raman     | dr.priya@sentrycare.lab | Medical Superintendent |        |         |       |       | user_defined |
+  | 2     | Arun       |             | Kumar     | it.admin@sentrycare.lab | IT Administrator       |        |         |       |       | user_defined |
+  | 3     | Lakshmi    |             | S         | hr@sentrycare.lab       | HR                     |        |         |       |       | user_defined |
+  +---------------------------------------------------------------------------------------------------------------------------------------------------+
+
+[34m[*][m 3 rows returned
+[recon-ng][sentrycare] > modules load reporting/html
+[recon-ng][sentrycare][html] > options set CREATOR "K YUGESH"
+CREATOR => "K YUGESH"
+[recon-ng][sentrycare][html] > options set CUSTOMER SentryCare-lab
+CUSTOMER => SentryCare-lab
+[recon-ng][sentrycare][html] > options set FILENAME /opt/lab/report/raw/t3_reconng_report.html
+FILENAME => /opt/lab/report/raw/t3_reconng_report.html
+[recon-ng][sentrycare][html] > run
+[34m[*][m Report generated at '/opt/lab/report/raw/t3_reconng_report.html'.
+[recon-ng][sentrycare][html] > exit

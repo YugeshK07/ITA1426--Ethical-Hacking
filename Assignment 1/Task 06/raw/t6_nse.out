@@ -1,0 +1,59 @@
+Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-12-30 23:00 IST
+Nmap scan report for 10.10.10.10
+Host is up (0.000016s latency).
+
+PORT     STATE  SERVICE      VERSION
+21/tcp   open   ftp          vsftpd 2.0.8 or later
+22/tcp   open   ssh          OpenSSH 9.6p1 Ubuntu 3ubuntu13.20 (Ubuntu Linux; protocol 2.0)
+80/tcp   closed http
+139/tcp  closed netbios-ssn
+443/tcp  closed https
+445/tcp  closed microsoft-ds
+8080/tcp open   http         nginx 1.14.0
+|_http-server-header: nginx/1.14.0
+| http-vuln-cve2011-3192: 
+|   VULNERABLE:
+|   Apache byterange filter DoS
+|     State: VULNERABLE
+|     IDs:  CVE:CVE-2011-3192  BID:49303
+|       The Apache web server is vulnerable to a denial of service attack when numerous
+|       overlapping byte ranges are requested.
+|     Disclosure date: 2011-08-19
+|     References:
+|       https://www.securityfocus.com/bid/49303
+|       https://seclists.org/fulldisclosure/2011/Aug/175
+|       https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2011-3192
+|_      https://www.tenable.com/plugins/nessus/55976
+MAC Address: 82:DE:B7:0A:37:A6 (Unknown)
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Nmap scan report for 10.10.10.20
+Host is up (0.000031s latency).
+
+PORT     STATE  SERVICE     VERSION
+21/tcp   closed ftp
+22/tcp   closed ssh
+80/tcp   closed http
+139/tcp  open   netbios-ssn Samba smbd 4.6.2
+443/tcp  closed https
+445/tcp  open   netbios-ssn Samba smbd 4.6.2
+8080/tcp closed http-proxy
+MAC Address: 62:6F:24:EF:4B:0D (Unknown)
+
+Nmap scan report for 10.10.20.10
+Host is up (0.000037s latency).
+
+PORT     STATE  SERVICE      VERSION
+21/tcp   closed ftp
+22/tcp   closed ssh
+80/tcp   open   http         Apache httpd 2.4.58 ((Ubuntu))
+|_http-server-header: Apache/2.4.58 (Ubuntu)
+|_http-vuln-cve2017-1001000: ERROR: Script execution failed (use -d to debug)
+139/tcp  closed netbios-ssn
+443/tcp  open   ssl/http     Apache httpd 2.4.58 ((Ubuntu))
+|_http-server-header: Apache/2.4.58 (Ubuntu)
+445/tcp  closed microsoft-ds
+8080/tcp closed http-proxy
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 3 IP addresses (3 hosts up) scanned in 359.96 seconds

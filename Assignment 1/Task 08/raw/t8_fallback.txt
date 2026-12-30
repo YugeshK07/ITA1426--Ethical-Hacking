@@ -1,0 +1,31 @@
+# Nmap 7.94SVN scan initiated Wed Dec 30 22:32:30 2026 as: nmap -Pn -p 21,22,53,80,443,445,8080 --exclude 10.10.10.5 --open -oN /opt/lab/report/raw/t8_fallback.txt 10.10.10.0/24 10.10.20.0/24
+Nmap scan report for 10.10.10.10
+Host is up (0.000020s latency).
+Not shown: 4 closed tcp ports (reset)
+PORT     STATE SERVICE
+21/tcp   open  ftp
+22/tcp   open  ssh
+8080/tcp open  http-proxy
+MAC Address: 82:DE:B7:0A:37:A6 (Unknown)
+
+Nmap scan report for 10.10.10.20
+Host is up (0.000029s latency).
+Not shown: 6 closed tcp ports (reset)
+PORT    STATE SERVICE
+445/tcp open  microsoft-ds
+MAC Address: 62:6F:24:EF:4B:0D (Unknown)
+
+Nmap scan report for 10.10.20.10
+Host is up (0.000012s latency).
+Not shown: 5 closed tcp ports (reset)
+PORT    STATE SERVICE
+80/tcp  open  http
+443/tcp open  https
+
+Nmap scan report for 10.10.20.20
+Host is up (0.000029s latency).
+Not shown: 6 closed tcp ports (reset)
+PORT   STATE SERVICE
+53/tcp open  domain
+
+# Nmap done at Wed Dec 30 22:37:27 2026 -- 511 IP addresses (259 hosts up) scanned in 296.87 seconds

@@ -1,0 +1,10 @@
+# Nmap 7.94SVN scan initiated Wed Dec 30 22:24:47 2026 as: nmap -sV -p 80,443 -oN /opt/lab/report/raw/t5_sV_portal.txt 10.10.20.10
+Nmap scan report for 10.10.20.10
+Host is up (0.000035s latency).
+
+PORT    STATE SERVICE  VERSION
+80/tcp  open  http     Apache httpd 2.4.58 ((Ubuntu))
+443/tcp open  ssl/http Apache httpd 2.4.58 ((Ubuntu))
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Wed Dec 30 22:25:12 2026 -- 1 IP address (1 host up) scanned in 25.34 seconds

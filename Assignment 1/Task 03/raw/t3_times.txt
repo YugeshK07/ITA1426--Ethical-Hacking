@@ -1,0 +1,2 @@
+dork_seconds .395432753
+reconng_seconds 5.034068744

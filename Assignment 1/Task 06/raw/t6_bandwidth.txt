@@ -1,0 +1,6 @@
+normal_solo nuclei seconds=327 exit=0 findings=32
+normal_solo nse seconds=47 exit=0 findings=8
+normal_solo nikto seconds=16 exit=0 findings=27
+lowbw_parallel nse seconds=90 exit=0 findings=8
+lowbw_parallel nikto seconds=128 exit=0 findings=27
+lowbw_parallel nuclei seconds=368 exit=0 findings=31

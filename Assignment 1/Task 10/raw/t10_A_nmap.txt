@@ -1,0 +1,354 @@
+# Nmap 7.94SVN scan initiated Wed Dec 30 23:20:18 2026 as: nmap -sS -sV -T4 -p- -oN /opt/lab/report/raw/t10_A_nmap.txt 10.10.30.101-110 10.10.30.10
+Nmap scan report for 10.10.30.101
+Host is up (0.0000020s latency).
+Not shown: 65534 closed tcp ports (reset)
+PORT   STATE SERVICE VERSION
+80/tcp open  http    PumpOS/1.0
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port80-TCP:V=7.94SVN%I=7%D=12/30%Time=6B35446E%P=x86_64-pc-linux-gnu%r(
+SF:GetRequest,71,"HTTP/1\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nCont
+SF:ent-Length:\x2054\r\n\r\nInfusionPump\x20IP-01\x20fw=1\.0\.3\x20status=
+SF:RUNNING\x20rate=50ml/h")%r(HTTPOptions,71,"HTTP/1\.0\x20200\x20OK\r\nSe
+SF:rver:\x20PumpOS/1\.0\r\nContent-Length:\x2054\r\n\r\nInfusionPump\x20IP
+SF:-01\x20fw=1\.0\.3\x20status=RUNNING\x20rate=50ml/h")%r(RTSPRequest,71,"
+SF:HTTP/1\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nContent-Length:\x20
+SF:54\r\n\r\nInfusionPump\x20IP-01\x20fw=1\.0\.3\x20status=RUNNING\x20rate
+SF:=50ml/h")%r(X11Probe,71,"HTTP/1\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\
+SF:.0\r\nContent-Length:\x2054\r\n\r\nInfusionPump\x20IP-01\x20fw=1\.0\.3\
+SF:x20status=RUNNING\x20rate=50ml/h")%r(FourOhFourRequest,71,"HTTP/1\.0\x2
+SF:0200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nContent-Length:\x2054\r\n\r\nIn
+SF:fusionPump\x20IP-01\x20fw=1\.0\.3\x20status=RUNNING\x20rate=50ml/h")%r(
+SF:GenericLines,71,"HTTP/1\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nCo
+SF:ntent-Length:\x2054\r\n\r\nInfusionPump\x20IP-01\x20fw=1\.0\.3\x20statu
+SF:s=RUNNING\x20rate=50ml/h")%r(RPCCheck,71,"HTTP/1\.0\x20200\x20OK\r\nSer
+SF:ver:\x20PumpOS/1\.0\r\nContent-Length:\x2054\r\n\r\nInfusionPump\x20IP-
+SF:01\x20fw=1\.0\.3\x20status=RUNNING\x20rate=50ml/h")%r(DNSVersionBindReq
+SF:TCP,71,"HTTP/1\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nContent-Len
+SF:gth:\x2054\r\n\r\nInfusionPump\x20IP-01\x20fw=1\.0\.3\x20status=RUNNING
+SF:\x20rate=50ml/h")%r(DNSStatusRequestTCP,71,"HTTP/1\.0\x20200\x20OK\r\nS
+SF:erver:\x20PumpOS/1\.0\r\nContent-Length:\x2054\r\n\r\nInfusionPump\x20I
+SF:P-01\x20fw=1\.0\.3\x20status=RUNNING\x20rate=50ml/h")%r(Help,71,"HTTP/1
+SF:\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nContent-Length:\x2054\r\n
+SF:\r\nInfusionPump\x20IP-01\x20fw=1\.0\.3\x20status=RUNNING\x20rate=50ml/
+SF:h")%r(SSLSessionReq,71,"HTTP/1\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\.
+SF:0\r\nContent-Length:\x2054\r\n\r\nInfusionPump\x20IP-01\x20fw=1\.0\.3\x
+SF:20status=RUNNING\x20rate=50ml/h")%r(TerminalServerCookie,71,"HTTP/1\.0\
+SF:x20200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nContent-Length:\x2054\r\n\r\n
+SF:InfusionPump\x20IP-01\x20fw=1\.0\.3\x20status=RUNNING\x20rate=50ml/h");
+
+Nmap scan report for 10.10.30.102
+Host is up (0.0000020s latency).
+Not shown: 65534 closed tcp ports (reset)
+PORT   STATE    SERVICE VERSION
+80/tcp filtered http
+
+Nmap scan report for 10.10.30.103
+Host is up (0.0000020s latency).
+Not shown: 65534 closed tcp ports (reset)
+PORT   STATE SERVICE VERSION
+80/tcp open  http    PumpOS/1.0
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port80-TCP:V=7.94SVN%I=7%D=12/30%Time=6B354470%P=x86_64-pc-linux-gnu%r(
+SF:GetRequest,71,"HTTP/1\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nCont
+SF:ent-Length:\x2054\r\n\r\nInfusionPump\x20IP-03\x20fw=1\.0\.3\x20status=
+SF:RUNNING\x20rate=50ml/h")%r(HTTPOptions,71,"HTTP/1\.0\x20200\x20OK\r\nSe
+SF:rver:\x20PumpOS/1\.0\r\nContent-Length:\x2054\r\n\r\nInfusionPump\x20IP
+SF:-03\x20fw=1\.0\.3\x20status=RUNNING\x20rate=50ml/h")%r(RTSPRequest,71,"
+SF:HTTP/1\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nContent-Length:\x20
+SF:54\r\n\r\nInfusionPump\x20IP-03\x20fw=1\.0\.3\x20status=RUNNING\x20rate
+SF:=50ml/h")%r(X11Probe,71,"HTTP/1\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\
+SF:.0\r\nContent-Length:\x2054\r\n\r\nInfusionPump\x20IP-03\x20fw=1\.0\.3\
+SF:x20status=RUNNING\x20rate=50ml/h")%r(FourOhFourRequest,71,"HTTP/1\.0\x2
+SF:0200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nContent-Length:\x2054\r\n\r\nIn
+SF:fusionPump\x20IP-03\x20fw=1\.0\.3\x20status=RUNNING\x20rate=50ml/h")%r(
+SF:GenericLines,71,"HTTP/1\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nCo
+SF:ntent-Length:\x2054\r\n\r\nInfusionPump\x20IP-03\x20fw=1\.0\.3\x20statu
+SF:s=RUNNING\x20rate=50ml/h")%r(RPCCheck,71,"HTTP/1\.0\x20200\x20OK\r\nSer
+SF:ver:\x20PumpOS/1\.0\r\nContent-Length:\x2054\r\n\r\nInfusionPump\x20IP-
+SF:03\x20fw=1\.0\.3\x20status=RUNNING\x20rate=50ml/h")%r(DNSVersionBindReq
+SF:TCP,71,"HTTP/1\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nContent-Len
+SF:gth:\x2054\r\n\r\nInfusionPump\x20IP-03\x20fw=1\.0\.3\x20status=RUNNING
+SF:\x20rate=50ml/h")%r(DNSStatusRequestTCP,71,"HTTP/1\.0\x20200\x20OK\r\nS
+SF:erver:\x20PumpOS/1\.0\r\nContent-Length:\x2054\r\n\r\nInfusionPump\x20I
+SF:P-03\x20fw=1\.0\.3\x20status=RUNNING\x20rate=50ml/h")%r(Help,71,"HTTP/1
+SF:\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nContent-Length:\x2054\r\n
+SF:\r\nInfusionPump\x20IP-03\x20fw=1\.0\.3\x20status=RUNNING\x20rate=50ml/
+SF:h")%r(SSLSessionReq,71,"HTTP/1\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\.
+SF:0\r\nContent-Length:\x2054\r\n\r\nInfusionPump\x20IP-03\x20fw=1\.0\.3\x
+SF:20status=RUNNING\x20rate=50ml/h")%r(TerminalServerCookie,71,"HTTP/1\.0\
+SF:x20200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nContent-Length:\x2054\r\n\r\n
+SF:InfusionPump\x20IP-03\x20fw=1\.0\.3\x20status=RUNNING\x20rate=50ml/h");
+
+Nmap scan report for 10.10.30.104
+Host is up (0.0000020s latency).
+Not shown: 65534 closed tcp ports (reset)
+PORT   STATE SERVICE VERSION
+80/tcp open  http    PumpOS/1.0
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port80-TCP:V=7.94SVN%I=7%D=12/30%Time=6B354470%P=x86_64-pc-linux-gnu%r(
+SF:GetRequest,71,"HTTP/1\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nCont
+SF:ent-Length:\x2054\r\n\r\nInfusionPump\x20IP-04\x20fw=1\.0\.3\x20status=
+SF:RUNNING\x20rate=50ml/h")%r(HTTPOptions,71,"HTTP/1\.0\x20200\x20OK\r\nSe
+SF:rver:\x20PumpOS/1\.0\r\nContent-Length:\x2054\r\n\r\nInfusionPump\x20IP
+SF:-04\x20fw=1\.0\.3\x20status=RUNNING\x20rate=50ml/h")%r(RTSPRequest,71,"
+SF:HTTP/1\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nContent-Length:\x20
+SF:54\r\n\r\nInfusionPump\x20IP-04\x20fw=1\.0\.3\x20status=RUNNING\x20rate
+SF:=50ml/h")%r(X11Probe,71,"HTTP/1\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\
+SF:.0\r\nContent-Length:\x2054\r\n\r\nInfusionPump\x20IP-04\x20fw=1\.0\.3\
+SF:x20status=RUNNING\x20rate=50ml/h")%r(FourOhFourRequest,71,"HTTP/1\.0\x2
+SF:0200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nContent-Length:\x2054\r\n\r\nIn
+SF:fusionPump\x20IP-04\x20fw=1\.0\.3\x20status=RUNNING\x20rate=50ml/h")%r(
+SF:GenericLines,71,"HTTP/1\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nCo
+SF:ntent-Length:\x2054\r\n\r\nInfusionPump\x20IP-04\x20fw=1\.0\.3\x20statu
+SF:s=RUNNING\x20rate=50ml/h")%r(RPCCheck,71,"HTTP/1\.0\x20200\x20OK\r\nSer
+SF:ver:\x20PumpOS/1\.0\r\nContent-Length:\x2054\r\n\r\nInfusionPump\x20IP-
+SF:04\x20fw=1\.0\.3\x20status=RUNNING\x20rate=50ml/h")%r(DNSVersionBindReq
+SF:TCP,71,"HTTP/1\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nContent-Len
+SF:gth:\x2054\r\n\r\nInfusionPump\x20IP-04\x20fw=1\.0\.3\x20status=RUNNING
+SF:\x20rate=50ml/h")%r(DNSStatusRequestTCP,71,"HTTP/1\.0\x20200\x20OK\r\nS
+SF:erver:\x20PumpOS/1\.0\r\nContent-Length:\x2054\r\n\r\nInfusionPump\x20I
+SF:P-04\x20fw=1\.0\.3\x20status=RUNNING\x20rate=50ml/h")%r(Help,71,"HTTP/1
+SF:\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nContent-Length:\x2054\r\n
+SF:\r\nInfusionPump\x20IP-04\x20fw=1\.0\.3\x20status=RUNNING\x20rate=50ml/
+SF:h")%r(SSLSessionReq,71,"HTTP/1\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\.
+SF:0\r\nContent-Length:\x2054\r\n\r\nInfusionPump\x20IP-04\x20fw=1\.0\.3\x
+SF:20status=RUNNING\x20rate=50ml/h")%r(TerminalServerCookie,71,"HTTP/1\.0\
+SF:x20200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nContent-Length:\x2054\r\n\r\n
+SF:InfusionPump\x20IP-04\x20fw=1\.0\.3\x20status=RUNNING\x20rate=50ml/h");
+
+Nmap scan report for 10.10.30.105
+Host is up (0.0000020s latency).
+Not shown: 65534 closed tcp ports (reset)
+PORT   STATE SERVICE VERSION
+80/tcp open  http    PumpOS/1.0
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port80-TCP:V=7.94SVN%I=7%D=12/30%Time=6B354473%P=x86_64-pc-linux-gnu%r(
+SF:GetRequest,71,"HTTP/1\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nCont
+SF:ent-Length:\x2054\r\n\r\nInfusionPump\x20IP-05\x20fw=1\.0\.3\x20status=
+SF:RUNNING\x20rate=50ml/h")%r(HTTPOptions,71,"HTTP/1\.0\x20200\x20OK\r\nSe
+SF:rver:\x20PumpOS/1\.0\r\nContent-Length:\x2054\r\n\r\nInfusionPump\x20IP
+SF:-05\x20fw=1\.0\.3\x20status=RUNNING\x20rate=50ml/h")%r(RTSPRequest,71,"
+SF:HTTP/1\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nContent-Length:\x20
+SF:54\r\n\r\nInfusionPump\x20IP-05\x20fw=1\.0\.3\x20status=RUNNING\x20rate
+SF:=50ml/h")%r(X11Probe,71,"HTTP/1\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\
+SF:.0\r\nContent-Length:\x2054\r\n\r\nInfusionPump\x20IP-05\x20fw=1\.0\.3\
+SF:x20status=RUNNING\x20rate=50ml/h")%r(FourOhFourRequest,71,"HTTP/1\.0\x2
+SF:0200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nContent-Length:\x2054\r\n\r\nIn
+SF:fusionPump\x20IP-05\x20fw=1\.0\.3\x20status=RUNNING\x20rate=50ml/h")%r(
+SF:GenericLines,71,"HTTP/1\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nCo
+SF:ntent-Length:\x2054\r\n\r\nInfusionPump\x20IP-05\x20fw=1\.0\.3\x20statu
+SF:s=RUNNING\x20rate=50ml/h")%r(RPCCheck,71,"HTTP/1\.0\x20200\x20OK\r\nSer
+SF:ver:\x20PumpOS/1\.0\r\nContent-Length:\x2054\r\n\r\nInfusionPump\x20IP-
+SF:05\x20fw=1\.0\.3\x20status=RUNNING\x20rate=50ml/h")%r(DNSVersionBindReq
+SF:TCP,71,"HTTP/1\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nContent-Len
+SF:gth:\x2054\r\n\r\nInfusionPump\x20IP-05\x20fw=1\.0\.3\x20status=RUNNING
+SF:\x20rate=50ml/h")%r(DNSStatusRequestTCP,71,"HTTP/1\.0\x20200\x20OK\r\nS
+SF:erver:\x20PumpOS/1\.0\r\nContent-Length:\x2054\r\n\r\nInfusionPump\x20I
+SF:P-05\x20fw=1\.0\.3\x20status=RUNNING\x20rate=50ml/h")%r(Help,71,"HTTP/1
+SF:\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nContent-Length:\x2054\r\n
+SF:\r\nInfusionPump\x20IP-05\x20fw=1\.0\.3\x20status=RUNNING\x20rate=50ml/
+SF:h")%r(SSLSessionReq,71,"HTTP/1\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\.
+SF:0\r\nContent-Length:\x2054\r\n\r\nInfusionPump\x20IP-05\x20fw=1\.0\.3\x
+SF:20status=RUNNING\x20rate=50ml/h")%r(TerminalServerCookie,71,"HTTP/1\.0\
+SF:x20200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nContent-Length:\x2054\r\n\r\n
+SF:InfusionPump\x20IP-05\x20fw=1\.0\.3\x20status=RUNNING\x20rate=50ml/h");
+
+Nmap scan report for 10.10.30.106
+Host is up (0.0000020s latency).
+Not shown: 65534 closed tcp ports (reset)
+PORT   STATE    SERVICE VERSION
+80/tcp filtered http
+
+Nmap scan report for 10.10.30.107
+Host is up (0.0000020s latency).
+Not shown: 65534 closed tcp ports (reset)
+PORT   STATE SERVICE VERSION
+80/tcp open  http    PumpOS/1.0
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port80-TCP:V=7.94SVN%I=7%D=12/30%Time=6B354474%P=x86_64-pc-linux-gnu%r(
+SF:GetRequest,71,"HTTP/1\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nCont
+SF:ent-Length:\x2054\r\n\r\nInfusionPump\x20IP-07\x20fw=1\.0\.3\x20status=
+SF:RUNNING\x20rate=50ml/h")%r(HTTPOptions,71,"HTTP/1\.0\x20200\x20OK\r\nSe
+SF:rver:\x20PumpOS/1\.0\r\nContent-Length:\x2054\r\n\r\nInfusionPump\x20IP
+SF:-07\x20fw=1\.0\.3\x20status=RUNNING\x20rate=50ml/h")%r(RTSPRequest,71,"
+SF:HTTP/1\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nContent-Length:\x20
+SF:54\r\n\r\nInfusionPump\x20IP-07\x20fw=1\.0\.3\x20status=RUNNING\x20rate
+SF:=50ml/h")%r(X11Probe,71,"HTTP/1\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\
+SF:.0\r\nContent-Length:\x2054\r\n\r\nInfusionPump\x20IP-07\x20fw=1\.0\.3\
+SF:x20status=RUNNING\x20rate=50ml/h")%r(FourOhFourRequest,71,"HTTP/1\.0\x2
+SF:0200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nContent-Length:\x2054\r\n\r\nIn
+SF:fusionPump\x20IP-07\x20fw=1\.0\.3\x20status=RUNNING\x20rate=50ml/h")%r(
+SF:GenericLines,71,"HTTP/1\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nCo
+SF:ntent-Length:\x2054\r\n\r\nInfusionPump\x20IP-07\x20fw=1\.0\.3\x20statu
+SF:s=RUNNING\x20rate=50ml/h")%r(RPCCheck,71,"HTTP/1\.0\x20200\x20OK\r\nSer
+SF:ver:\x20PumpOS/1\.0\r\nContent-Length:\x2054\r\n\r\nInfusionPump\x20IP-
+SF:07\x20fw=1\.0\.3\x20status=RUNNING\x20rate=50ml/h")%r(DNSVersionBindReq
+SF:TCP,71,"HTTP/1\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nContent-Len
+SF:gth:\x2054\r\n\r\nInfusionPump\x20IP-07\x20fw=1\.0\.3\x20status=RUNNING
+SF:\x20rate=50ml/h")%r(DNSStatusRequestTCP,71,"HTTP/1\.0\x20200\x20OK\r\nS
+SF:erver:\x20PumpOS/1\.0\r\nContent-Length:\x2054\r\n\r\nInfusionPump\x20I
+SF:P-07\x20fw=1\.0\.3\x20status=RUNNING\x20rate=50ml/h")%r(Help,71,"HTTP/1
+SF:\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nContent-Length:\x2054\r\n
+SF:\r\nInfusionPump\x20IP-07\x20fw=1\.0\.3\x20status=RUNNING\x20rate=50ml/
+SF:h")%r(SSLSessionReq,71,"HTTP/1\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\.
+SF:0\r\nContent-Length:\x2054\r\n\r\nInfusionPump\x20IP-07\x20fw=1\.0\.3\x
+SF:20status=RUNNING\x20rate=50ml/h")%r(TerminalServerCookie,71,"HTTP/1\.0\
+SF:x20200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nContent-Length:\x2054\r\n\r\n
+SF:InfusionPump\x20IP-07\x20fw=1\.0\.3\x20status=RUNNING\x20rate=50ml/h");
+
+Nmap scan report for 10.10.30.108
+Host is up (0.0000020s latency).
+Not shown: 65534 closed tcp ports (reset)
+PORT   STATE SERVICE VERSION
+80/tcp open  http    PumpOS/1.0
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port80-TCP:V=7.94SVN%I=7%D=12/30%Time=6B354472%P=x86_64-pc-linux-gnu%r(
+SF:GetRequest,71,"HTTP/1\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nCont
+SF:ent-Length:\x2054\r\n\r\nInfusionPump\x20IP-08\x20fw=1\.0\.3\x20status=
+SF:RUNNING\x20rate=50ml/h")%r(HTTPOptions,71,"HTTP/1\.0\x20200\x20OK\r\nSe
+SF:rver:\x20PumpOS/1\.0\r\nContent-Length:\x2054\r\n\r\nInfusionPump\x20IP
+SF:-08\x20fw=1\.0\.3\x20status=RUNNING\x20rate=50ml/h")%r(RTSPRequest,71,"
+SF:HTTP/1\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nContent-Length:\x20
+SF:54\r\n\r\nInfusionPump\x20IP-08\x20fw=1\.0\.3\x20status=RUNNING\x20rate
+SF:=50ml/h")%r(X11Probe,71,"HTTP/1\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\
+SF:.0\r\nContent-Length:\x2054\r\n\r\nInfusionPump\x20IP-08\x20fw=1\.0\.3\
+SF:x20status=RUNNING\x20rate=50ml/h")%r(FourOhFourRequest,71,"HTTP/1\.0\x2
+SF:0200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nContent-Length:\x2054\r\n\r\nIn
+SF:fusionPump\x20IP-08\x20fw=1\.0\.3\x20status=RUNNING\x20rate=50ml/h")%r(
+SF:GenericLines,71,"HTTP/1\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nCo
+SF:ntent-Length:\x2054\r\n\r\nInfusionPump\x20IP-08\x20fw=1\.0\.3\x20statu
+SF:s=RUNNING\x20rate=50ml/h")%r(RPCCheck,71,"HTTP/1\.0\x20200\x20OK\r\nSer
+SF:ver:\x20PumpOS/1\.0\r\nContent-Length:\x2054\r\n\r\nInfusionPump\x20IP-
+SF:08\x20fw=1\.0\.3\x20status=RUNNING\x20rate=50ml/h")%r(DNSVersionBindReq
+SF:TCP,71,"HTTP/1\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nContent-Len
+SF:gth:\x2054\r\n\r\nInfusionPump\x20IP-08\x20fw=1\.0\.3\x20status=RUNNING
+SF:\x20rate=50ml/h")%r(DNSStatusRequestTCP,71,"HTTP/1\.0\x20200\x20OK\r\nS
+SF:erver:\x20PumpOS/1\.0\r\nContent-Length:\x2054\r\n\r\nInfusionPump\x20I
+SF:P-08\x20fw=1\.0\.3\x20status=RUNNING\x20rate=50ml/h")%r(Help,71,"HTTP/1
+SF:\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nContent-Length:\x2054\r\n
+SF:\r\nInfusionPump\x20IP-08\x20fw=1\.0\.3\x20status=RUNNING\x20rate=50ml/
+SF:h")%r(SSLSessionReq,71,"HTTP/1\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\.
+SF:0\r\nContent-Length:\x2054\r\n\r\nInfusionPump\x20IP-08\x20fw=1\.0\.3\x
+SF:20status=RUNNING\x20rate=50ml/h")%r(TerminalServerCookie,71,"HTTP/1\.0\
+SF:x20200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nContent-Length:\x2054\r\n\r\n
+SF:InfusionPump\x20IP-08\x20fw=1\.0\.3\x20status=RUNNING\x20rate=50ml/h");
+
+Nmap scan report for 10.10.30.109
+Host is up (0.0000020s latency).
+Not shown: 65534 closed tcp ports (reset)
+PORT   STATE SERVICE VERSION
+80/tcp open  http    PumpOS/1.0
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port80-TCP:V=7.94SVN%I=7%D=12/30%Time=6B354487%P=x86_64-pc-linux-gnu%r(
+SF:GetRequest,71,"HTTP/1\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nCont
+SF:ent-Length:\x2054\r\n\r\nInfusionPump\x20IP-09\x20fw=1\.0\.3\x20status=
+SF:RUNNING\x20rate=50ml/h")%r(HTTPOptions,71,"HTTP/1\.0\x20200\x20OK\r\nSe
+SF:rver:\x20PumpOS/1\.0\r\nContent-Length:\x2054\r\n\r\nInfusionPump\x20IP
+SF:-09\x20fw=1\.0\.3\x20status=RUNNING\x20rate=50ml/h")%r(RTSPRequest,71,"
+SF:HTTP/1\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nContent-Length:\x20
+SF:54\r\n\r\nInfusionPump\x20IP-09\x20fw=1\.0\.3\x20status=RUNNING\x20rate
+SF:=50ml/h")%r(X11Probe,71,"HTTP/1\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\
+SF:.0\r\nContent-Length:\x2054\r\n\r\nInfusionPump\x20IP-09\x20fw=1\.0\.3\
+SF:x20status=RUNNING\x20rate=50ml/h")%r(FourOhFourRequest,71,"HTTP/1\.0\x2
+SF:0200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nContent-Length:\x2054\r\n\r\nIn
+SF:fusionPump\x20IP-09\x20fw=1\.0\.3\x20status=RUNNING\x20rate=50ml/h")%r(
+SF:GenericLines,71,"HTTP/1\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nCo
+SF:ntent-Length:\x2054\r\n\r\nInfusionPump\x20IP-09\x20fw=1\.0\.3\x20statu
+SF:s=RUNNING\x20rate=50ml/h")%r(RPCCheck,71,"HTTP/1\.0\x20200\x20OK\r\nSer
+SF:ver:\x20PumpOS/1\.0\r\nContent-Length:\x2054\r\n\r\nInfusionPump\x20IP-
+SF:09\x20fw=1\.0\.3\x20status=RUNNING\x20rate=50ml/h")%r(DNSVersionBindReq
+SF:TCP,71,"HTTP/1\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nContent-Len
+SF:gth:\x2054\r\n\r\nInfusionPump\x20IP-09\x20fw=1\.0\.3\x20status=RUNNING
+SF:\x20rate=50ml/h")%r(DNSStatusRequestTCP,71,"HTTP/1\.0\x20200\x20OK\r\nS
+SF:erver:\x20PumpOS/1\.0\r\nContent-Length:\x2054\r\n\r\nInfusionPump\x20I
+SF:P-09\x20fw=1\.0\.3\x20status=RUNNING\x20rate=50ml/h")%r(Help,71,"HTTP/1
+SF:\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nContent-Length:\x2054\r\n
+SF:\r\nInfusionPump\x20IP-09\x20fw=1\.0\.3\x20status=RUNNING\x20rate=50ml/
+SF:h")%r(SSLSessionReq,71,"HTTP/1\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\.
+SF:0\r\nContent-Length:\x2054\r\n\r\nInfusionPump\x20IP-09\x20fw=1\.0\.3\x
+SF:20status=RUNNING\x20rate=50ml/h")%r(TerminalServerCookie,71,"HTTP/1\.0\
+SF:x20200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nContent-Length:\x2054\r\n\r\n
+SF:InfusionPump\x20IP-09\x20fw=1\.0\.3\x20status=RUNNING\x20rate=50ml/h");
+
+Nmap scan report for 10.10.30.110
+Host is up (0.0000020s latency).
+Not shown: 65534 closed tcp ports (reset)
+PORT   STATE SERVICE VERSION
+80/tcp open  http    PumpOS/1.0
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port80-TCP:V=7.94SVN%I=7%D=12/30%Time=6B354487%P=x86_64-pc-linux-gnu%r(
+SF:GetRequest,71,"HTTP/1\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nCont
+SF:ent-Length:\x2054\r\n\r\nInfusionPump\x20IP-10\x20fw=1\.0\.3\x20status=
+SF:RUNNING\x20rate=50ml/h")%r(HTTPOptions,71,"HTTP/1\.0\x20200\x20OK\r\nSe
+SF:rver:\x20PumpOS/1\.0\r\nContent-Length:\x2054\r\n\r\nInfusionPump\x20IP
+SF:-10\x20fw=1\.0\.3\x20status=RUNNING\x20rate=50ml/h")%r(RTSPRequest,71,"
+SF:HTTP/1\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nContent-Length:\x20
+SF:54\r\n\r\nInfusionPump\x20IP-10\x20fw=1\.0\.3\x20status=RUNNING\x20rate
+SF:=50ml/h")%r(X11Probe,71,"HTTP/1\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\
+SF:.0\r\nContent-Length:\x2054\r\n\r\nInfusionPump\x20IP-10\x20fw=1\.0\.3\
+SF:x20status=RUNNING\x20rate=50ml/h")%r(FourOhFourRequest,71,"HTTP/1\.0\x2
+SF:0200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nContent-Length:\x2054\r\n\r\nIn
+SF:fusionPump\x20IP-10\x20fw=1\.0\.3\x20status=RUNNING\x20rate=50ml/h")%r(
+SF:GenericLines,71,"HTTP/1\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nCo
+SF:ntent-Length:\x2054\r\n\r\nInfusionPump\x20IP-10\x20fw=1\.0\.3\x20statu
+SF:s=RUNNING\x20rate=50ml/h")%r(RPCCheck,71,"HTTP/1\.0\x20200\x20OK\r\nSer
+SF:ver:\x20PumpOS/1\.0\r\nContent-Length:\x2054\r\n\r\nInfusionPump\x20IP-
+SF:10\x20fw=1\.0\.3\x20status=RUNNING\x20rate=50ml/h")%r(DNSVersionBindReq
+SF:TCP,71,"HTTP/1\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nContent-Len
+SF:gth:\x2054\r\n\r\nInfusionPump\x20IP-10\x20fw=1\.0\.3\x20status=RUNNING
+SF:\x20rate=50ml/h")%r(DNSStatusRequestTCP,71,"HTTP/1\.0\x20200\x20OK\r\nS
+SF:erver:\x20PumpOS/1\.0\r\nContent-Length:\x2054\r\n\r\nInfusionPump\x20I
+SF:P-10\x20fw=1\.0\.3\x20status=RUNNING\x20rate=50ml/h")%r(Help,71,"HTTP/1
+SF:\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nContent-Length:\x2054\r\n
+SF:\r\nInfusionPump\x20IP-10\x20fw=1\.0\.3\x20status=RUNNING\x20rate=50ml/
+SF:h")%r(SSLSessionReq,71,"HTTP/1\.0\x20200\x20OK\r\nServer:\x20PumpOS/1\.
+SF:0\r\nContent-Length:\x2054\r\n\r\nInfusionPump\x20IP-10\x20fw=1\.0\.3\x
+SF:20status=RUNNING\x20rate=50ml/h")%r(TerminalServerCookie,71,"HTTP/1\.0\
+SF:x20200\x20OK\r\nServer:\x20PumpOS/1\.0\r\nContent-Length:\x2054\r\n\r\n
+SF:InfusionPump\x20IP-10\x20fw=1\.0\.3\x20status=RUNNING\x20rate=50ml/h");
+
+Nmap scan report for 10.10.30.10
+Host is up (0.0000020s latency).
+Not shown: 65534 closed tcp ports (reset)
+PORT     STATE SERVICE VERSION
+5000/tcp open  upnp?
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port5000-TCP:V=7.94SVN%I=7%D=12/30%Time=6B35448A%P=x86_64-pc-linux-gnu%
+SF:r(GetRequest,289,"HTTP/1\.1\x20200\x20OK\r\nServer:\x20Werkzeug/3\.1\.9
+SF:\x20Python/3\.13\.18\r\nDate:\x20Wed,\x2030\x20Dec\x202026\x2017:51:06\
+SF:x20GMT\r\nContent-Type:\x20application/xml\r\nserver:\x20amazon\.com\r\
+SF:nstatus:\x20200\r\nx-amzn-requestid:\x20t2OnXszRV52UaAKa4RHERQRGkjwWBLP
+SF:CU5pJBkTMXrDAExJ6hOaR\r\nContent-Length:\x20346\r\nAccess-Control-Allow
+SF:-Origin:\x20\*\r\nConnection:\x20close\r\n\r\n<\?xml\x20version=\"1\.0\
+SF:"\x20encoding=\"utf-8\"\?>\n<ListAllMyBucketsResult\x20xmlns=\"http://s
+SF:3\.amazonaws\.com/doc/2006-03-01/\"><Buckets><Bucket><Name>sentrycare-r
+SF:eports</Name><CreationDate>2026-12-30T17:49:57\.000Z</CreationDate></Bu
+SF:cket></Buckets><Owner><DisplayName>webfile</DisplayName><ID>bcaf1ffd86f
+SF:41161ca5fb16fd081034f</ID></Owner></ListAllMyBucketsResult>")%r(RTSPReq
+SF:uest,238,"HTTP/1\.1\x20400\x20Bad\x20request\x20version\x20\('RTSP/1\.0
+SF:'\)\r\nServer:\x20Werkzeug/3\.1\.9\x20Python/3\.13\.18\r\nDate:\x20Wed,
+SF:\x2030\x20Dec\x202026\x2017:51:06\x20GMT\r\nConnection:\x20close\r\nCon
+SF:tent-Type:\x20text/html;charset=utf-8\r\nContent-Length:\x20364\r\n\r\n
+SF:<!DOCTYPE\x20HTML>\n<html\x20lang=\"en\">\n\x20\x20\x20\x20<head>\n\x20
+SF:\x20\x20\x20\x20\x20\x20\x20<meta\x20charset=\"utf-8\">\n\x20\x20\x20\x
+SF:20\x20\x20\x20\x20<title>Error\x20response</title>\n\x20\x20\x20\x20</h
+SF:ead>\n\x20\x20\x20\x20<body>\n\x20\x20\x20\x20\x20\x20\x20\x20<h1>Error
+SF:\x20response</h1>\n\x20\x20\x20\x20\x20\x20\x20\x20<p>Error\x20code:\x2
+SF:0400</p>\n\x20\x20\x20\x20\x20\x20\x20\x20<p>Message:\x20Bad\x20request
+SF:\x20version\x20\('RTSP/1\.0'\)\.</p>\n\x20\x20\x20\x20\x20\x20\x20\x20<
+SF:p>Error\x20code\x20explanation:\x20400\x20-\x20Bad\x20request\x20syntax
+SF:\x20or\x20unsupported\x20method\.</p>\n\x20\x20\x20\x20</body>\n</html>
+SF:\n")%r(HTTPOptions,277,"HTTP/1\.1\x20400\x20BAD\x20REQUEST\r\nServer:\x
+SF:20Werkzeug/3\.1\.9\x20Python/3\.13\.18\r\nDate:\x20Wed,\x2030\x20Dec\x2
+SF:02026\x2017:51:21\x20GMT\r\nContent-Type:\x20application/xml\r\nserver:
+SF:\x20amazon\.com\r\nstatus:\x20400\r\nx-amzn-requestid:\x20KFiVE231a6HQ8
+SF:MBeMW9islSJmVGWGJtoo8LEn9LuGg2nXQUe3fEQ\r\nContent-Length:\x20319\r\nAc
+SF:cess-Control-Allow-Origin:\x20\*\r\nConnection:\x20close\r\n\r\n<\?xml\
+SF:x20version=\"1\.0\"\x20encoding=\"utf-8\"\?>\n<Error><Code>BadRequest</
+SF:Code><Message>Insufficient\x20information\.\x20Origin\x20request\x20hea
+SF:der\x20needed\.</Message><RequestId>KFiVE231a6HQ8MBeMW9islSJmVGWGJtoo8L
+SF:En9LuGg2nXQUe3fEQ</RequestId><HostId>9Gjjt1m\+cjU4OPvX9O9/8RuvnG41MRb/1
+SF:8Oux2o5H5MY7ISNTlXN\+Dz9IG62/ILVxhAGI0qyPfg=</HostId></Error>");
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Wed Dec 30 23:22:33 2026 -- 11 IP addresses (11 hosts up) scanned in 134.52 seconds

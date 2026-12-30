@@ -1,0 +1,152 @@
+[31m[!] Unable to synchronize module index. (ProxyError).[m
+[32m[*][m Version check disabled.
+
+    _/_/_/    _/_/_/_/    _/_/_/    _/_/_/    _/      _/            _/      _/    _/_/_/
+   _/    _/  _/        _/        _/      _/  _/_/    _/            _/_/    _/  _/       
+  _/_/_/    _/_/_/    _/        _/      _/  _/  _/  _/  _/_/_/_/  _/  _/  _/  _/  _/_/_/
+ _/    _/  _/        _/        _/      _/  _/    _/_/            _/    _/_/  _/      _/ 
+_/    _/  _/_/_/_/    _/_/_/    _/_/_/    _/      _/            _/      _/    _/_/_/    
+
+
+                                          /\
+                                         / \\ /\
+    Sponsored by...               /\  /\/  \\V  \/\
+                                 / \\/ // \\\\\ \\ \/\
+                                // // BLACK HILLS \/ \\
+                               www.blackhillsinfosec.com
+
+                  ____   ____   ____   ____ _____ _  ____   ____  ____
+                 |____] | ___/ |____| |       |   | |____  |____ |
+                 |      |   \_ |    | |____   |   |  ____| |____ |____
+                                   www.practisec.com
+
+                      [33m[recon-ng v5.1.2, Tim Tomes (@lanmaster53)][m                       
+
+[34m[3] Recon modules[m
+[34m[1] Reporting modules[m
+
+[recon-ng][default] > workspaces create sentrycare
+[recon-ng][sentrycare] > options set NAMESERVER 10.10.20.20
+NAMESERVER => 10.10.20.20
+[recon-ng][sentrycare] > db insert domains sentrycare.lab~user
+[34m[*][m 1 rows affected.
+[recon-ng][sentrycare] > modules load recon/domains-hosts/brute_hosts
+[recon-ng][sentrycare][brute_hosts] > options set WORDLIST /tmp/words.txt
+WORDLIST => /tmp/words.txt
+[recon-ng][sentrycare][brute_hosts] > run
+
+--------------
+SENTRYCARE.LAB
+--------------
+[34m[*][m No Wildcard DNS entry found.
+[32m[*][m www.sentrycare.lab => (A) 10.10.20.10
+[32m[*][m portal.sentrycare.lab => (A) 10.10.20.10
+[34m[*][m vpn.sentrycare.lab => No record found.
+[32m[*][m mail.sentrycare.lab => (A) 10.10.20.20
+[32m[*][m ns1.sentrycare.lab => (A) 10.10.20.20
+[34m[*][m backup.sentrycare.lab => No record found.
+[32m[*][m files.sentrycare.lab => (A) 10.10.10.20
+[34m[*][m admin.sentrycare.lab => No record found.
+[34m[*][m dev.sentrycare.lab => No record found.
+[32m[*][m intranet.sentrycare.lab => (A) 10.10.10.10
+[32m[*][m Country: None
+[32m[*][m Host: portal.sentrycare.lab
+[32m[*][m Ip_Address: 10.10.20.10
+[32m[*][m Latitude: None
+[32m[*][m Country: None
+[32m[*][m Longitude: None
+[32m[*][m Host: files.sentrycare.lab
+[32m[*][m Notes: None
+[32m[*][m Region: None
+[32m[*][m --------------------------------------------------
+[32m[*][m Ip_Address: 10.10.10.20
+[32m[*][m Country: None
+[32m[*][m Latitude: None
+[32m[*][m Longitude: None
+[32m[*][m Notes: None
+[32m[*][m Region: None
+[32m[*][m --------------------------------------------------
+[32m[*][m Host: ns1.sentrycare.lab
+[32m[*][m Ip_Address: 10.10.20.20
+[32m[*][m Latitude: None
+[32m[*][m Longitude: None
+[32m[*][m Notes: None
+[32m[*][m Region: None
+[32m[*][m --------------------------------------------------
+[32m[*][m Country: None
+[32m[*][m Host: mail.sentrycare.lab
+[32m[*][m Ip_Address: 10.10.20.20
+[32m[*][m Latitude: None
+[32m[*][m Longitude: None
+[32m[*][m Notes: None
+[32m[*][m Region: None
+[32m[*][m --------------------------------------------------
+[32m[*][m Country: None
+[32m[*][m Host: www.sentrycare.lab
+[32m[*][m Ip_Address: 10.10.20.10
+[32m[*][m Latitude: None
+[32m[*][m Longitude: None
+[32m[*][m Notes: None
+[32m[*][m Region: None
+[32m[*][m --------------------------------------------------
+[32m[*][m Country: None
+[32m[*][m Host: intranet.sentrycare.lab
+[32m[*][m Ip_Address: 10.10.10.10
+[32m[*][m Latitude: None
+[32m[*][m Longitude: None
+[32m[*][m Notes: None
+[32m[*][m Region: None
+[32m[*][m --------------------------------------------------
+
+-------
+SUMMARY
+-------
+[32m[*][m 6 total (6 new) hosts found.
+[recon-ng][sentrycare][brute_hosts] > modules load recon/hosts-hosts/reverse_resolve
+[recon-ng][sentrycare] > modules load recon/hosts-hosts/reverse_resolve
+[recon-ng][sentrycare][reverse_resolve] > run
+[34m[*][m 10.10.20.10 => Invalid nameserver.
+[34m[*][m 10.10.10.20 => Invalid nameserver.
+[34m[*][m 10.10.20.20 => Invalid nameserver.
+[34m[*][m 10.10.10.10 => Invalid nameserver.
+[recon-ng][sentrycare][reverse_resolve] > modules load recon/domains-contacts/whois_pocs
+[recon-ng][sentrycare] > modules load recon/domains-contacts/whois_pocs
+[recon-ng][sentrycare][whois_pocs] > run
+
+--------------
+SENTRYCARE.LAB
+--------------
+[34m[*][m URL: http://whois.arin.net/rest/pocs;domain=sentrycare.lab
+[31m[!] HTTPConnectionPool(host='whois.arin.net', port=80): Max retries exceeded with url: /rest/pocs;domain=sentrycare.lab (Caused by NameResolutionError("HTTPConnection(host='whois.arin.net', port=80): Failed to resolve 'whois.arin.net' ([Errno -3] Temporary failure in name resolution)")).[m
+[31m[!] Something broken? See https://github.com/lanmaster53/recon-ng/wiki/Troubleshooting#issue-reporting.[m
+[recon-ng][sentrycare][whois_pocs] > db insert contacts Priya~~Raman~dr.priya@sentrycare.lab~Medical Superintendent~~~user
+[31m[!] Columns and values length mismatch.[m
+[recon-ng][sentrycare][whois_pocs] > db insert contacts Arun~~Kumar~it.admin@sentrycare.lab~IT Administrator~~~user
+[31m[!] Columns and values length mismatch.[m
+[recon-ng][sentrycare][whois_pocs] > show hosts
+
+  +---------------------------------------------------------------------------------------------------------------+
+  | rowid |           host          |  ip_address | region | country | latitude | longitude | notes |    module   |
+  +---------------------------------------------------------------------------------------------------------------+
+  | 1     | portal.sentrycare.lab   | 10.10.20.10 |        |         |          |           |       | brute_hosts |
+  | 2     | files.sentrycare.lab    | 10.10.10.20 |        |         |          |           |       | brute_hosts |
+  | 3     | ns1.sentrycare.lab      | 10.10.20.20 |        |         |          |           |       | brute_hosts |
+  | 4     | mail.sentrycare.lab     | 10.10.20.20 |        |         |          |           |       | brute_hosts |
+  | 5     | www.sentrycare.lab      | 10.10.20.10 |        |         |          |           |       | brute_hosts |
+  | 6     | intranet.sentrycare.lab | 10.10.10.10 |        |         |          |           |       | brute_hosts |
+  +---------------------------------------------------------------------------------------------------------------+
+
+[34m[*][m 6 rows returned
+[recon-ng][sentrycare][whois_pocs] > show contacts
+[34m[*][m No data returned.
+[recon-ng][sentrycare][whois_pocs] > modules load reporting/html
+[recon-ng][sentrycare] > modules load reporting/html
+[recon-ng][sentrycare][html] > options set CREATOR "K YUGESH"
+CREATOR => "K YUGESH"
+[recon-ng][sentrycare][html] > options set CUSTOMER SentryCare-lab
+CUSTOMER => SentryCare-lab
+[recon-ng][sentrycare][html] > options set FILENAME /opt/lab/report/raw/t3_reconng_report.html
+FILENAME => /opt/lab/report/raw/t3_reconng_report.html
+[recon-ng][sentrycare][html] > run
+[34m[*][m Report generated at '/opt/lab/report/raw/t3_reconng_report.html'.
+[recon-ng][sentrycare][html] > exit

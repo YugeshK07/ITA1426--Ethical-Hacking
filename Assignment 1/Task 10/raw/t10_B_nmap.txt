@@ -1,0 +1,82 @@
+# Nmap 7.94SVN scan initiated Wed Dec 30 23:22:38 2026 as: nmap -sT -p 80,443,502 --max-parallelism 1 --scan-delay 1s --max-rate 2 -oN /opt/lab/report/raw/t10_B_nmap.txt 10.10.30.101-110
+Nmap scan report for 10.10.30.101
+Host is up (0.000089s latency).
+
+PORT    STATE  SERVICE
+80/tcp  open   http
+443/tcp closed https
+502/tcp closed mbap
+
+Nmap scan report for 10.10.30.102
+Host is up (0.00011s latency).
+
+PORT    STATE  SERVICE
+80/tcp  open   http
+443/tcp closed https
+502/tcp closed mbap
+
+Nmap scan report for 10.10.30.103
+Host is up (0.000095s latency).
+
+PORT    STATE  SERVICE
+80/tcp  open   http
+443/tcp closed https
+502/tcp closed mbap
+
+Nmap scan report for 10.10.30.104
+Host is up (0.000093s latency).
+
+PORT    STATE  SERVICE
+80/tcp  open   http
+443/tcp closed https
+502/tcp closed mbap
+
+Nmap scan report for 10.10.30.105
+Host is up (0.000088s latency).
+
+PORT    STATE  SERVICE
+80/tcp  open   http
+443/tcp closed https
+502/tcp closed mbap
+
+Nmap scan report for 10.10.30.106
+Host is up (0.00011s latency).
+
+PORT    STATE  SERVICE
+80/tcp  open   http
+443/tcp closed https
+502/tcp closed mbap
+
+Nmap scan report for 10.10.30.107
+Host is up (0.000038s latency).
+
+PORT    STATE  SERVICE
+80/tcp  open   http
+443/tcp closed https
+502/tcp closed mbap
+
+Nmap scan report for 10.10.30.108
+Host is up (0.000084s latency).
+
+PORT    STATE  SERVICE
+80/tcp  open   http
+443/tcp closed https
+502/tcp closed mbap
+
+Nmap scan report for 10.10.30.109
+Host is up (0.00014s latency).
+
+PORT    STATE  SERVICE
+80/tcp  open   http
+443/tcp closed https
+502/tcp closed mbap
+
+Nmap scan report for 10.10.30.110
+Host is up (0.000037s latency).
+
+PORT    STATE  SERVICE
+80/tcp  open   http
+443/tcp closed https
+502/tcp closed mbap
+
+# Nmap done at Wed Dec 30 23:23:11 2026 -- 10 IP addresses (10 hosts up) scanned in 32.57 seconds

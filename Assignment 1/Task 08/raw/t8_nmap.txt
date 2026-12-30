@@ -1,0 +1,107 @@
+# Nmap 7.94SVN scan initiated Wed Dec 30 22:28:30 2026 as: nmap -O --traceroute --exclude 10.10.10.5 -oN /opt/lab/report/raw/t8_nmap.txt 10.10.10.0/24 10.10.20.0/24
+Nmap scan report for 10.10.10.1
+Host is up (0.0000050s latency).
+All 1000 scanned ports on 10.10.10.1 are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: 12:FF:E9:8B:E7:A2 (Unknown)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: general purpose
+Running: Linux 2.6.X
+OS CPE: cpe:/o:linux:linux_kernel:2.6.18
+OS details: Linux 2.6.18
+Network Distance: 1 hop
+
+TRACEROUTE
+HOP RTT     ADDRESS
+1   0.00 ms 10.10.10.1
+
+Nmap scan report for 10.10.10.10
+Host is up (0.000060s latency).
+Not shown: 996 closed tcp ports (reset)
+PORT     STATE SERVICE
+21/tcp   open  ftp
+22/tcp   open  ssh
+199/tcp  open  smux
+8080/tcp open  http-proxy
+MAC Address: 82:DE:B7:0A:37:A6 (Unknown)
+Device type: general purpose|webcam
+Running (JUST GUESSING): Linux 5.X|3.X|4.X|2.6.X (91%), FreeBSD 11.X (86%), AXIS embedded (86%)
+OS CPE: cpe:/o:linux:linux_kernel:5 cpe:/o:linux:linux_kernel:3.2 cpe:/o:linux:linux_kernel:4 cpe:/o:linux:linux_kernel:2.6 cpe:/o:freebsd:freebsd:11.0 cpe:/o:linux:linux_kernel:2.6.17 cpe:/h:axis:210a_network_camera cpe:/h:axis:211_network_camera
+Aggressive OS guesses: Linux 5.3 - 5.4 (91%), Linux 3.2 (88%), Linux 3.2 - 4.9 (87%), Linux 3.8 (87%), Linux 4.15 - 5.8 (87%), Linux 5.4 (87%), Linux 3.1 (87%), Linux 2.6.32 - 3.10 (86%), Linux 2.6.32 (86%), FreeBSD 11.0-STABLE (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 1 hop
+
+TRACEROUTE
+HOP RTT     ADDRESS
+1   0.06 ms 10.10.10.10
+
+Nmap scan report for 10.10.10.20
+Host is up (0.0000090s latency).
+Not shown: 998 closed tcp ports (reset)
+PORT    STATE SERVICE
+139/tcp open  netbios-ssn
+445/tcp open  microsoft-ds
+MAC Address: 62:6F:24:EF:4B:0D (Unknown)
+Device type: general purpose|webcam
+Running (JUST GUESSING): Linux 5.X|3.X|4.X|2.6.X (91%), FreeBSD 11.X (86%), AXIS embedded (86%)
+OS CPE: cpe:/o:linux:linux_kernel:5 cpe:/o:linux:linux_kernel:3.2 cpe:/o:linux:linux_kernel:4 cpe:/o:linux:linux_kernel:2.6 cpe:/o:freebsd:freebsd:11.1 cpe:/o:linux:linux_kernel:2.6.17 cpe:/h:axis:210a_network_camera cpe:/h:axis:211_network_camera
+Aggressive OS guesses: Linux 5.3 - 5.4 (91%), Linux 3.2 (88%), Linux 3.2 - 4.9 (87%), Linux 3.8 (87%), Linux 4.15 - 5.8 (87%), Linux 3.1 (87%), Linux 2.6.32 - 3.10 (86%), Linux 2.6.32 (86%), FreeBSD 11.1-STABLE (86%), Linux 5.0 - 5.5 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 1 hop
+
+TRACEROUTE
+HOP RTT     ADDRESS
+1   0.01 ms 10.10.10.20
+
+Nmap scan report for 10.10.20.1
+Host is up (0.0000090s latency).
+All 1000 scanned ports on 10.10.20.1 are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: general purpose
+Running: Linux 2.6.X
+OS CPE: cpe:/o:linux:linux_kernel:2.6.18
+OS details: Linux 2.6.18
+Network Distance: 1 hop
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT     ADDRESS
+1   0.01 ms 10.10.20.1
+
+Nmap scan report for 10.10.20.10
+Host is up (0.000051s latency).
+Not shown: 998 closed tcp ports (reset)
+PORT    STATE SERVICE
+80/tcp  open  http
+443/tcp open  https
+Device type: general purpose|webcam
+Running (JUST GUESSING): Linux 5.X|3.X|4.X|2.6.X (90%), AXIS embedded (86%)
+OS CPE: cpe:/o:linux:linux_kernel:5 cpe:/o:linux:linux_kernel:3.2 cpe:/o:linux:linux_kernel:4 cpe:/o:linux:linux_kernel:2.6 cpe:/o:linux:linux_kernel:2.6.17 cpe:/h:axis:210a_network_camera cpe:/h:axis:211_network_camera
+Aggressive OS guesses: Linux 5.3 - 5.4 (90%), Linux 3.2 (88%), Linux 3.2 - 4.9 (87%), Linux 4.15 - 5.8 (87%), Linux 5.4 (87%), Linux 3.1 (87%), Linux 2.6.32 - 3.10 (86%), Linux 2.6.32 (86%), Linux 5.0 - 5.5 (86%), AXIS 210A or 211 Network Camera (Linux 2.6.17) (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 2 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT     ADDRESS
+1   ...
+2   0.06 ms 10.10.20.10
+
+Nmap scan report for 10.10.20.20
+Host is up (0.000010s latency).
+Not shown: 999 closed tcp ports (reset)
+PORT   STATE SERVICE
+53/tcp open  domain
+Device type: general purpose|webcam
+Running (JUST GUESSING): Linux 3.X|2.6.X (87%), FreeBSD 11.X (86%), AXIS embedded (86%)
+OS CPE: cpe:/o:linux:linux_kernel:3.1 cpe:/o:freebsd:freebsd:11.1 cpe:/o:linux:linux_kernel:2.6.17 cpe:/h:axis:210a_network_camera cpe:/h:axis:211_network_camera
+Aggressive OS guesses: Linux 3.1 (87%), Linux 3.2 (87%), FreeBSD 11.1-STABLE (86%), AXIS 210A or 211 Network Camera (Linux 2.6.17) (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 2 hops
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT     ADDRESS
+1   ...
+2   0.01 ms 10.10.20.20
+
+OS detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Wed Dec 30 22:29:59 2026 -- 511 IP addresses (6 hosts up) scanned in 89.21 seconds

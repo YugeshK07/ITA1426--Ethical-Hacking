@@ -1,0 +1,37 @@
+Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-12-30 22:21 IST
+Nmap scan report for 10.10.10.10
+Host is up (0.00014s latency).
+
+PORT    STATE  SERVICE
+53/udp  closed domain
+123/udp closed ntp
+137/udp closed netbios-ns
+138/udp closed netbios-dgm
+161/udp open   snmp
+500/udp closed isakmp
+MAC Address: 82:DE:B7:0A:37:A6 (Unknown)
+
+Nmap scan report for 10.10.10.20
+Host is up (0.000075s latency).
+
+PORT    STATE         SERVICE
+53/udp  closed        domain
+123/udp closed        ntp
+137/udp open          netbios-ns
+138/udp open|filtered netbios-dgm
+161/udp open|filtered snmp
+500/udp closed        isakmp
+MAC Address: 62:6F:24:EF:4B:0D (Unknown)
+
+Nmap scan report for 10.10.20.20
+Host is up (0.00013s latency).
+
+PORT    STATE         SERVICE
+53/udp  open          domain
+123/udp closed        ntp
+137/udp closed        netbios-ns
+138/udp open|filtered netbios-dgm
+161/udp closed        snmp
+500/udp closed        isakmp
+
+Nmap done: 3 IP addresses (3 hosts up) scanned in 31.94 seconds

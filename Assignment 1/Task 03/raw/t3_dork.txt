@@ -1,0 +1,19 @@
+# site:sentrycare.lab filetype:pdf
+./10.10.20.10/docs/visiting-hours.pdf
+Author: arun.kumar (IT Admin) | Creator: WINFS01 Word export
+# site:sentrycare.lab filetype:sql
+./10.10.20.10/backup/db.sql
+# site:sentrycare.lab intitle:"index of"
+./10.10.20.10/backup/index.html?C=D;O=A
+./10.10.20.10/backup/index.html?C=S;O=A
+./10.10.20.10/backup/index.html
+./10.10.20.10/backup/index.html?C=N;O=D
+./10.10.20.10/backup/index.html?C=M;O=A
+# site:sentrycare.lab inurl:login
+./10.10.20.10/login.php
+# site:sentrycare.lab "@sentrycare.lab"
+dr.priya@sentrycare.lab
+hr@sentrycare.lab
+it.admin@sentrycare.lab
+# HTML comments
+<!-- TODO remove /backup/ before go-live -->

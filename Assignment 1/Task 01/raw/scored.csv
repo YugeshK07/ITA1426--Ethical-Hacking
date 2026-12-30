@@ -1,0 +1,18 @@
+score,source,finding,location
+8.0,nuclei,ftp-weak-credentials,10.10.10.10:21
+8.0,zap,Cross Site Scripting (Reflected),http://10.10.20.10/search.php?q=%3C%2Fp%3E%3CscrIpt%3Ealert%281%29%3B%3C%2FscRipt%3E%3Cp%3E
+8.0,zap,SQL Injection,http://10.10.20.10/login.php
+5.5,nuclei,ftp-anonymous-login,10.10.10.10:21
+5.5,nse,ftp-anon,lab
+5.5,nse,smb-signing,lab
+5.5,nse,snmp-public,lab
+5.5,zap,Content Security Policy (CSP) Header Not Set,http://10.10.20.10
+5.5,zap,Directory Browsing,http://10.10.20.10/docs/
+5.5,zap,Missing Anti-clickjacking Header,http://10.10.20.10
+3.0,nuclei,ssh-password-auth,10.10.10.10:22
+3.0,nuclei,nginx-eol,http://10.10.10.10:8080
+3.0,nuclei,backup-directory-listing,http://10.10.20.10:80/backup/
+3.0,nuclei,backup-directory-listing,https://10.10.20.10:443/backup/
+3.0,nuclei,self-signed-ssl,10.10.20.10:443
+3.0,zap,"Server Leaks Version Information via ""Server"" HTTP Response Header Field",http://10.10.20.10
+3.0,zap,X-Content-Type-Options Header Missing,http://10.10.20.10

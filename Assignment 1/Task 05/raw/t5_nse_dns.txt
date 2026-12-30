@@ -1,0 +1,10 @@
+# Nmap 7.94SVN scan initiated Wed Dec 30 22:26:13 2026 as: nmap -p 53 --script dns-zone-transfer,dns-nsid --script-args dns-zone-transfer.domain=sentrycare.lab -oN /opt/lab/report/raw/t5_nse_dns.txt 10.10.20.20
+Nmap scan report for 10.10.20.20
+Host is up (0.000044s latency).
+
+PORT   STATE SERVICE
+53/tcp open  domain
+| dns-nsid: 
+|_  bind.version: 9.18
+
+# Nmap done at Wed Dec 30 22:26:34 2026 -- 1 IP address (1 host up) scanned in 21.21 seconds

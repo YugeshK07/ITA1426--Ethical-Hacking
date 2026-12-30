@@ -1,0 +1,35 @@
+- Nikto v2.1.5
+---------------------------------------------------------------------------
++ Target IP:          10.10.20.10
++ Target Hostname:    10.10.20.10
++ Target Port:        80
++ Start Time:         2026-12-30 23:13:22 (GMT5.5)
+---------------------------------------------------------------------------
++ Server: Apache/2.4.58 (Ubuntu)
++ The anti-clickjacking X-Frame-Options header is not present.
++ No CGI Directories found (use '-C all' to force check all possible dirs)
++ DEBUG HTTP verb may show server debugging information. See http://msdn.microsoft.com/en-us/library/e8z01xdh%28VS.80%29.aspx for details.
++ OSVDB-3268: /backup/: Directory indexing found.
++ OSVDB-3092: /backup/: This might be interesting...
++ OSVDB-3268: /docs/: Directory indexing found.
++ Cookie PHPSESSID created without the httponly flag
++ /login.php: Admin login page/section found.
++ 6544 items checked: 0 error(s) and 7 item(s) reported on remote host
++ End Time:           2026-12-30 23:13:26 (GMT5.5) (4 seconds)
+---------------------------------------------------------------------------
++ 1 host(s) tested
+- Nikto v2.1.5
+---------------------------------------------------------------------------
++ Target IP:          10.10.10.10
++ Target Hostname:    10.10.10.10
++ Target Port:        8080
++ Start Time:         2026-12-30 23:13:30 (GMT5.5)
+---------------------------------------------------------------------------
++ Server: nginx/1.14.0
++ Server leaks inodes via ETags, header found with file /, fields: 0x6b353214 0x1d 
++ The anti-clickjacking X-Frame-Options header is not present.
++ No CGI Directories found (use '-C all' to force check all possible dirs)
++ 6544 items checked: 0 error(s) and 2 item(s) reported on remote host
++ End Time:           2026-12-30 23:13:34 (GMT5.5) (4 seconds)
+---------------------------------------------------------------------------
++ 1 host(s) tested

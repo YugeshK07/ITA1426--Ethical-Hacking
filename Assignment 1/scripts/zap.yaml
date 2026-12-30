@@ -1,0 +1,8 @@
+env:
+  contexts: [{name: portal, urls: ["http://10.10.20.10"], excludePaths: ["http://10.10.20.10/dvwa/logout.*","http://10.10.20.10/dvwa/setup.*","http://10.10.20.10/dvwa/security.*"]}]
+jobs:
+  - {type: spider, parameters: {maxDuration: 2}}
+  - {type: passiveScan-wait, parameters: {maxDuration: 2}}
+  - {type: activeScan, parameters: {maxScanDurationInMins: 6}}
+  - {type: report, parameters: {template: traditional-html, reportDir: /opt/lab/report/raw, reportFile: pipeline/zap.html}}
+  - {type: report, parameters: {template: traditional-json, reportDir: /opt/lab/report/raw, reportFile: pipeline/zap.json}}

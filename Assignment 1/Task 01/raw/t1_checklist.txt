@@ -1,0 +1,12 @@
+C01  | FAIL | FTP anonymous login disabled
+C02  | FAIL | SSH root login disabled
+C03  | FAIL | SSH password authentication disabled
+C04  | FAIL | SNMP default community not in use
+C05  | FAIL | SMB signing required
+C06  | FAIL | SMB guest access disabled
+C07  | FAIL | DNS zone transfer restricted
+C08  | FAIL | Web directory listing disabled
+C09  | FAIL | No backup files in web root
+C10  | FAIL | Web server version is supported release
+C11  | FAIL | HTTP redirected to HTTPS
+C12  | FAIL | HSTS header present

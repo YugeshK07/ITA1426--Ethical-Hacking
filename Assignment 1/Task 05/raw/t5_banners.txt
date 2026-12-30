@@ -1,0 +1,37 @@
+### nc 10.10.10.10 21
+220 SentryCare FTP (vsFTPd 3.0.5)
+### nc 10.10.10.10 22
+SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.20
+### HEAD 10.10.10.10 8080
+HTTP/1.1 200 OK
+Server: nginx/1.14.0
+Date: Wed, 30 Dec 2026 16:53:32 GMT
+Content-Type: text/html
+Content-Length: 29
+Last-Modified: Wed, 30 Dec 2026 16:32:20 GMT
+Connection: close
+ETag: "6b353214-1d"
+Accept-Ranges: bytes
+
+### HEAD 10.10.20.10 80
+HTTP/1.1 200 OK
+Date: Wed, 30 Dec 2026 16:53:32 GMT
+Server: Apache/2.4.58 (Ubuntu)
+Connection: close
+Content-Type: text/html; charset=UTF-8
+
+### HEAD 10.10.20.10 443 (openssl)
+HTTP/1.1 200 OK
+Date: Wed, 30 Dec 2026 16:53:32 GMT
+Server: Apache/2.4.58 (Ubuntu)
+Connection: close
+Content-Type: text/html; charset=UTF-8
+
+### nc 10.10.10.20 139
+(no banner)
+### nc 10.10.10.20 445
+(no banner)
+### nc 10.10.20.20 53
+(no banner)
+### nc 10.10.10.10 199
+(no banner)

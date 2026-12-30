@@ -1,0 +1,11 @@
+# Nmap 7.94SVN scan initiated Wed Dec 30 22:24:23 2026 as: nmap -sV -p 139,445 -oN /opt/lab/report/raw/t5_sV_winfs.txt 10.10.10.20
+Nmap scan report for 10.10.10.20
+Host is up (0.000053s latency).
+
+PORT    STATE SERVICE     VERSION
+139/tcp open  netbios-ssn Samba smbd 4.6.2
+445/tcp open  netbios-ssn Samba smbd 4.6.2
+MAC Address: 62:6F:24:EF:4B:0D (Unknown)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Wed Dec 30 22:24:47 2026 -- 1 IP address (1 host up) scanned in 24.37 seconds

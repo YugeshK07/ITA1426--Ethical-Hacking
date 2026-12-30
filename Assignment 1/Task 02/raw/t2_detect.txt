@@ -1,0 +1,8 @@
+--- dnsfs: packets from attacker counted by firewall
+   10   489            0    --  *      *       10.10.10.5           0.0.0.0/0           
+--- portal: packets from attacker counted by firewall
+  218 17491            0    --  *      *       10.10.10.5           0.0.0.0/0           
+--- linux: packets from attacker counted by firewall
+    5   268            0    --  *      *       10.10.10.5           0.0.0.0/0           
+--- winfs: packets from attacker counted by firewall
+    0     0            0    --  *      *       10.10.10.5           0.0.0.0/0           

@@ -1,0 +1,50 @@
+HTTP/1.0 200 OK
+Server: PumpOS/1.0
+Content-Length: 54
+
+InfusionPump IP-01 fw=1.0.3 status=RUNNING rate=50ml/h
+HTTP/1.0 200 OK
+Server: PumpOS/1.0
+Content-Length: 54
+
+InfusionPump IP-02 fw=1.0.3 status=RUNNING rate=50ml/h
+HTTP/1.0 200 OK
+Server: PumpOS/1.0
+Content-Length: 54
+
+InfusionPump IP-03 fw=1.0.3 status=RUNNING rate=50ml/h
+HTTP/1.0 200 OK
+Server: PumpOS/1.0
+Content-Length: 54
+
+InfusionPump IP-04 fw=1.0.3 status=RUNNING rate=50ml/h
+HTTP/1.0 200 OK
+Server: PumpOS/1.0
+Content-Length: 54
+
+InfusionPump IP-05 fw=1.0.3 status=RUNNING rate=50ml/h
+HTTP/1.0 200 OK
+Server: PumpOS/1.0
+Content-Length: 54
+
+InfusionPump IP-06 fw=1.0.3 status=RUNNING rate=50ml/h
+HTTP/1.0 200 OK
+Server: PumpOS/1.0
+Content-Length: 54
+
+InfusionPump IP-07 fw=1.0.3 status=RUNNING rate=50ml/h
+HTTP/1.0 200 OK
+Server: PumpOS/1.0
+Content-Length: 54
+
+InfusionPump IP-08 fw=1.0.3 status=RUNNING rate=50ml/h
+HTTP/1.0 200 OK
+Server: PumpOS/1.0
+Content-Length: 54
+
+InfusionPump IP-09 fw=1.0.3 status=RUNNING rate=50ml/h
+HTTP/1.0 200 OK
+Server: PumpOS/1.0
+Content-Length: 54
+
+InfusionPump IP-10 fw=1.0.3 status=RUNNING rate=50ml/h

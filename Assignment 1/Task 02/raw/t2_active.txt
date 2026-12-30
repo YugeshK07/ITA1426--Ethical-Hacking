@@ -1,0 +1,53 @@
+[22:03:05.959] $ nmap -sn
+Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-12-30 22:03 IST
+Nmap scan report for 10.10.10.1
+Host is up (0.000074s latency).
+MAC Address: 12:FF:E9:8B:E7:A2 (Unknown)
+Nmap scan report for 10.10.10.10
+Host is up (0.000012s latency).
+MAC Address: 82:DE:B7:0A:37:A6 (Unknown)
+Nmap scan report for 10.10.10.20
+Host is up (0.000069s latency).
+MAC Address: 62:6F:24:EF:4B:0D (Unknown)
+Nmap scan report for 10.10.10.5
+Host is up.
+Nmap scan report for 10.10.20.1
+Host is up (0.000071s latency).
+Nmap scan report for 10.10.20.10
+Host is up (0.000011s latency).
+Nmap scan report for 10.10.20.20
+Host is up (0.000056s latency).
+Nmap done: 512 IP addresses (7 hosts up) scanned in 45.12 seconds
+[22:03:51.129] $ dig axfr
+
+; <<>> DiG 9.18.39-0ubuntu0.24.04.9-Ubuntu <<>> axfr sentrycare.lab @10.10.20.20
+;; global options: +cmd
+sentrycare.lab.		300	IN	SOA	ns1.sentrycare.lab. it.admin.sentrycare.lab. 2026123001 3600 600 86400 300
+sentrycare.lab.		300	IN	NS	ns1.sentrycare.lab.
+sentrycare.lab.		300	IN	MX	10 mail.sentrycare.lab.
+sentrycare.lab.		300	IN	TXT	"SentryCare Hospital Krishnagiri - contact: dr.priya@sentrycare.lab"
+files.sentrycare.lab.	300	IN	A	10.10.10.20
+intranet.sentrycare.lab. 300	IN	A	10.10.10.10
+mail.sentrycare.lab.	300	IN	A	10.10.20.20
+ns1.sentrycare.lab.	300	IN	A	10.10.20.20
+portal.sentrycare.lab.	300	IN	A	10.10.20.10
+www.sentrycare.lab.	300	IN	A	10.10.20.10
+sentrycare.lab.		300	IN	SOA	ns1.sentrycare.lab. it.admin.sentrycare.lab. 2026123001 3600 600 86400 300
+;; Query time: 4 msec
+;; SERVER: 10.10.20.20#53(10.10.20.20) (TCP)
+;; WHEN: Wed Dec 30 22:03:51 IST 2026
+;; XFR size: 11 records (messages 1, bytes 406)
+
+[22:03:51.169] $ banner
+SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.20
+[22:03:56.179] $ nmap -sV top ports on public host
+Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-12-30 22:03 IST
+Nmap scan report for 10.10.20.10
+Host is up (0.0000040s latency).
+Not shown: 98 closed tcp ports (reset)
+PORT    STATE SERVICE  VERSION
+80/tcp  open  http     Apache httpd 2.4.58 ((Ubuntu))
+443/tcp open  ssl/http Apache httpd 2.4.58 ((Ubuntu))
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 25.42 seconds

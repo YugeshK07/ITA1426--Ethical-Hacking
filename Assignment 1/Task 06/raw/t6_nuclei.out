@@ -1,0 +1,143 @@
+
+                     __     _
+   ____  __  _______/ /__  (_)
+  / __ \/ / / / ___/ / _ \/ /
+ / / / / /_/ / /__/ /  __/ /
+/_/ /_/\__,_/\___/_/\___/_/   v3.11.1
+
+		projectdiscovery.io
+
+[ERR] Could not read nuclei-ignore file: open /root/.config/nuclei/.nuclei-ignore: no such file or directory
+[INF] Adjusting max-host-error to the concurrency value: 100
+[ERR] Could not read nuclei-ignore file: open /root/.config/nuclei/.nuclei-ignore: no such file or directory
+[[33mWRN[0m] Found 2 templates loaded with deprecated protocol syntax, update before v3 for continued support.
+[WRN] Found 282 templates with runtime error (use -validate flag for further examination)
+[INF] Current nuclei version: v3.11.1 (unknown) - remove '-duc' flag to enable update checks
+[INF] Current nuclei-templates version:  (unknown) - remove '-duc' flag to enable update checks
+[INF] New templates added in latest release: 0
+[INF] Templates loaded for current scan: 11041
+[INF] Executing 11041 signed templates from projectdiscovery/nuclei-templates
+[INF] Targets loaded for current scan: 8
+[INF] Running httpx on input host
+[INF] Found 0 URL from httpx
+[INF] Templates clustered: 2819 (Reduced 21416 Requests)
+[INF] Skipped 10.10.10.10:161 from target list as found unresponsive permanently: Get "https://10.10.10.10:161/index.action?redirect%3A%24%7B%23context%5B%22xwork.MethodAccessor.denyMethodExecution%22%5D%3Dfalse%2C%23f%3D%23%5FmemberAccess.getClass().getDeclaredField(%22allowStaticMethodAccess%22)%2C%23f.setAccessible(true)%2C%23f.set(%23%5FmemberAccess%2Ctrue)%2C%23a%3D%40java.lang.Runtime%40getRuntime().exec(%22sh%20-c%20id%22).getInputStream()%2C%23b%3Dnew%20java.io.InputStreamReader(%23a)%2C%23c%3Dnew%20java.io.BufferedReader(%23b)%2C%23d%3Dnew%20char%5B5000%5D%2C%23c.read(%23d)%2C%23genxor%3D%23context.get(%22com.opensymphony.xwork2.dispatcher.HttpServletResponse%22).getWriter()%2C%23genxor.println(%23d)%2C%23genxor.flush()%2C%23genxor.close()%7D": cause="port closed or filtered" address=10.10.10.10:161 chain="connection refused"
+[INF] Skipped 10.10.10.10:161 from target list as found unresponsive permanently: Post "https://10.10.10.10:161/axis2-admin/login": cause="port closed or filtered" address=10.10.10.10:161 chain="connection refused"
+[INF] Skipped 10.10.10.10:161 from target list as found unresponsive permanently: cause="port closed or filtered" address=10.10.10.10:161 chain="connection refused; got err while executing https://10.10.10.10:161/etc/passwd"
+[INF] Skipped 10.10.10.10:161 from target list as found unresponsive permanently: cause="port closed or filtered" address=10.10.10.10:161 chain="connection refused; got err while executing https://10.10.10.10:161/service/~iufo/com.ufida.web.action.ActionServlet?action=nc.ui.iufo.release.ReleaseRepMngAction&method=updateDelFlag&TableSelectedID=1%27);WAITFOR+DELAY+%270:0:6%27--"
+[INF] Skipped 10.10.10.10:161 from target list as found unresponsive permanently: Get "https://10.10.10.10:161/bitrix/redirect.php?event1&event2&event3&goto=https://interact.sh": cause="port closed or filtered" address=10.10.10.10:161 chain="connection refused"
+[INF] Skipped 10.10.10.10:161 from target list as found unresponsive permanently: Get "https://10.10.10.10:161/bitrix/rk.php?id=129&event1=banner&event2=click&event3=5+%2F+%5B129%5D+%5BGARMIN_AKCII%5D+Garmin+%E1%EE%ED%F3%F1+%ED%EE%E2%EE%F1%F2%FC+%E2+%E0%EA%F6%E8%E8&goto=https://interact.sh": cause="port closed or filtered" address=10.10.10.10:161 chain="connection refused"
+[INF] Skipped 10.10.10.10:161 from target list as found unresponsive permanently: Post "https://10.10.10.10:161/sys/ui/extend/varkind/custom.jsp": cause="port closed or filtered" address=10.10.10.10:161 chain="connection refused"
+[INF] Skipped 10.10.10.10:161 from target list as found unresponsive permanently: Post "https://10.10.10.10:161/user.action": cause="port closed or filtered" address=10.10.10.10:161 chain="connection refused"
+[INF] Skipped 10.10.20.10:43800 from target list as found unresponsive permanently: cause="port closed or filtered" address=10.10.20.10:43800 chain="connection refused; got err while executing http://10.10.20.10:43800/static-files/dnNwLD1.txt"
+[INF] Skipped 10.10.10.10:43800 from target list as found unresponsive permanently: cause="port closed or filtered" address=10.10.10.10:43800 chain="connection refused; got err while executing http://10.10.10.10:43800/static-files/dnNwLD1.txt"
+[INF] Skipped 10.10.20.20:53 from target list as found unresponsive 100 times
+[INF] Skipped 10.10.10.20:445 from target list as found unresponsive 100 times
+[INF] Skipped 10.10.20.10:8081 from target list as found unresponsive permanently: cause="port closed or filtered" address=10.10.20.10:8081 chain="connection refused; got err while executing http://10.10.20.10:8081/env"
+[INF] Skipped 10.10.10.10:8081 from target list as found unresponsive permanently: cause="port closed or filtered" address=10.10.10.10:8081 chain="connection refused; got err while executing http://10.10.10.10:8081/env"
+[INF] Skipped 10.10.10.20:445 from target list as found unresponsive 100 times
+[INF] Skipped 10.10.10.20:445 from target list as found unresponsive 100 times
+[INF] Skipped 10.10.10.20:445 from target list as found unresponsive 100 times
+[INF] Skipped 10.10.10.20:445 from target list as found unresponsive 100 times
+[INF] Skipped 10.10.10.20:445 from target list as found unresponsive 100 times
+[INF] Skipped 10.10.20.10:443 from target list as found unresponsive 100 times
+[INF] Skipped 10.10.20.10:443 from target list as found unresponsive 100 times
+[INF] Skipped 10.10.10.20:445 from target list as found unresponsive 100 times
+[waf-detect:nginxgeneric] [http] [info] http://10.10.10.10:8080
+[waf-detect:apachegeneric] [http] [info] https://10.10.20.10
+[waf-detect:apachegeneric] [http] [info] http://10.10.20.10
+[INF] Skipped 10.10.10.20:445 from target list as found unresponsive 100 times
+[ssh-auth-methods] [javascript] [info] 10.10.10.10:22 ["["publickey","password","keyboard-interactive"]"]
+[minecraft-enum] [javascript] [info] 10.10.10.10:21 ["Version: TP (vsFTPd 3.0 Description:. Online Players:\n Maximum Players:)"]
+[minecraft-enum] [javascript] [info] 10.10.10.10:22 ["Version: 9.6p1 Ubuntu-3 Description:ubuntu13. Online Players:\n Maximum Players:0"]
+[ssh-auth-methods] [javascript] [info] 10.10.10.10:22 ["["publickey","password","keyboard-interactive"]"]
+[smb-v1-supported] [javascript] [info] 10.10.10.20:445
+[smb2-server-time] [javascript] [info] 10.10.10.20:445 ["SystemTime: 2026-12-30T17:28:22.000Z ServerStartTime: 2009-04-22T19:24:48.000Z"]
+[smb-os-detect] [javascript] [info] 10.10.10.20:445 ["6.1.0"]
+[ssh-password-auth] [javascript] [info] 10.10.10.10:22
+[ssh-password-auth] [javascript] [info] 10.10.10.10:22
+[ssh-pqc-key-exchange:pqc-hybrid] [javascript] [info] 10.10.10.10:22 ["sntrup761x25519-sha512@openssh.com,curve25519-sha256,curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521,diffie-hellman-group-exchange-sha256,diffie-hellman-group16-sha512,diffie-hellman-group18-sha512,diffie-hellman-group14-sha256,ext-info-s,kex-strict-s-v00@openssh.com"]
+[ssh-server-enumeration] [javascript] [info] 10.10.10.10:22 ["SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.20"]
+[ssh-server-enumeration] [javascript] [info] 10.10.10.10:22 ["SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.20"]
+[ssh-sha1-hmac-algo] [javascript] [info] 10.10.10.10:22
+[ssh-sha1-hmac-algo] [javascript] [info] 10.10.10.10:22
+[smb-signing] [javascript] [medium] 10.10.10.20:445
+[smb-enum] [javascript] [info] 10.10.10.20:445 ["OSVersion: 6.1.0","NetBIOSComputerName: WINFS01","NetBIOSDomainName: WINFS01","DNSComputerNamen: vm","DNSComputerName: vm","ForestName:"]
+[smb-version-detect:smb-version] [javascript] [info] 10.10.10.20:445 ["SMB 2.1"]
+[smb2-capabilities] [javascript] [info] 10.10.10.20:445 ["["DFSSupport","LargeMTU","Leasing"]"]
+[ssh-pqc-key-exchange:pqc-hybrid] [javascript] [info] 10.10.10.10:22 ["sntrup761x25519-sha512@openssh.com,curve25519-sha256,curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521,diffie-hellman-group-exchange-sha256,diffie-hellman-group16-sha512,diffie-hellman-group18-sha512,diffie-hellman-group14-sha256,ext-info-s,kex-strict-s-v00@openssh.com"]
+[smb-shares] [javascript] [low] 10.10.10.20:445 ["[IPC$ records]"] [FQDN="10.10.10.20",Host="10.10.10.20",Hostname="10.10.10.20:445",Port="445",password="",username="administrator"]
+[ftp-anonymous-login] [tcp] [medium] 10.10.10.10:21 [password="guest@",username="anonymous"]
+[ftp-detect] [tcp] [info] 10.10.10.10:21
+[ftp-anonymous-login] [tcp] [medium] 10.10.10.10:21 [password="anonymous@",username="anonymous"]
+[ftp-anonymous-login] [tcp] [medium] 10.10.10.10:21 [password="anonymous",username="anonymous"]
+[ftp-anonymous-login] [tcp] [medium] 10.10.10.10:21 [password="test@example.com",username="ftp"]
+[ftp-anonymous-login] [tcp] [medium] 10.10.10.10:21 [password="guest@",username="ftp"]
+[ftp-anonymous-login] [tcp] [medium] 10.10.10.10:21 [password="test@example.com",username="anonymous"]
+[ftp-anonymous-login] [tcp] [medium] 10.10.10.10:21 [password="anonymous@",username="ftp"]
+[ftp-anonymous-login] [tcp] [medium] 10.10.10.10:21 [password="anonymous",username="ftp"]
+[ftp-anonymous-login] [tcp] [medium] 10.10.10.10:21 [password="ftp",username="ftp"]
+[ftp-weak-credentials] [tcp] [high] 10.10.10.10:21 [password="toor",username="ftp"]
+[ftp-weak-credentials] [tcp] [high] 10.10.10.10:21 [password="password",username="ftp"]
+[ftp-weak-credentials] [tcp] [high] 10.10.10.10:21 [password="123456",username="ftp"]
+[ftp-anonymous-login] [tcp] [medium] 10.10.10.10:21 [password="ftp",username="anonymous"]
+[ftp-weak-credentials] [tcp] [high] 10.10.10.10:21 [password="stingray",username="ftp"]
+[ftp-weak-credentials] [tcp] [high] 10.10.10.10:21 [password="nas",username="ftp"]
+[ftp-weak-credentials] [tcp] [high] 10.10.10.10:21 [password="pass1",username="ftp"]
+[ftp-weak-credentials] [tcp] [high] 10.10.10.10:21 [password="guest",username="ftp"]
+[ftp-weak-credentials] [tcp] [high] 10.10.10.10:21 [password="default",username="ftp"]
+[vsftpd-detect:version] [tcp] [info] 10.10.10.10:21 ["3.0.5"]
+[openssh-detect] [tcp] [info] 10.10.10.10:22 ["SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.20"]
+[tls-version] [ssl] [info] 10.10.20.10:443 ["tls12"]
+[tls-version] [ssl] [info] 10.10.20.10:443 ["tls13"]
+[INF] Skipped 10.10.10.10:5050 from target list as found unresponsive permanently: cause="port closed or filtered" address=10.10.10.10:5050 chain="connection refused; got err while executing http://10.10.10.10:5050"
+[INF] Skipped 10.10.10.20:445 from target list as found unresponsive 100 times
+[apache-detect] [http] [info] https://10.10.20.10 ["Apache/2.4.58 (Ubuntu)"]
+[nginx-version] [http] [info] http://10.10.10.10:8080 ["nginx/1.14.0"]
+[apache-detect] [http] [info] http://10.10.20.10 ["Apache/2.4.58 (Ubuntu)"]
+[http-missing-security-headers:strict-transport-security] [http] [info] http://10.10.10.10:8080
+[http-missing-security-headers:permissions-policy] [http] [info] http://10.10.10.10:8080
+[http-missing-security-headers:x-frame-options] [http] [info] http://10.10.10.10:8080
+[http-missing-security-headers:x-permitted-cross-domain-policies] [http] [info] http://10.10.10.10:8080
+[http-missing-security-headers:cross-origin-embedder-policy] [http] [info] http://10.10.10.10:8080
+[http-missing-security-headers:cross-origin-resource-policy] [http] [info] http://10.10.10.10:8080
+[http-missing-security-headers:content-security-policy] [http] [info] http://10.10.10.10:8080
+[http-missing-security-headers:x-content-type-options] [http] [info] http://10.10.10.10:8080
+[http-missing-security-headers:referrer-policy] [http] [info] http://10.10.10.10:8080
+[http-missing-security-headers:cross-origin-opener-policy] [http] [info] http://10.10.10.10:8080
+[nginx-eol:version] [http] [info] http://10.10.10.10:8080 ["1.14.0"]
+[http-missing-security-headers:x-frame-options] [http] [info] http://10.10.20.10
+[http-missing-security-headers:x-permitted-cross-domain-policies] [http] [info] http://10.10.20.10
+[http-missing-security-headers:cross-origin-opener-policy] [http] [info] http://10.10.20.10
+[http-missing-security-headers:cross-origin-resource-policy] [http] [info] http://10.10.20.10
+[http-missing-security-headers:strict-transport-security] [http] [info] http://10.10.20.10
+[http-missing-security-headers:x-content-type-options] [http] [info] http://10.10.20.10
+[http-missing-security-headers:referrer-policy] [http] [info] http://10.10.20.10
+[http-missing-security-headers:cross-origin-embedder-policy] [http] [info] http://10.10.20.10
+[http-missing-security-headers:content-security-policy] [http] [info] http://10.10.20.10
+[http-missing-security-headers:permissions-policy] [http] [info] http://10.10.20.10
+[http-missing-security-headers:strict-transport-security] [http] [info] https://10.10.20.10
+[http-missing-security-headers:x-frame-options] [http] [info] https://10.10.20.10
+[http-missing-security-headers:x-content-type-options] [http] [info] https://10.10.20.10
+[http-missing-security-headers:x-permitted-cross-domain-policies] [http] [info] https://10.10.20.10
+[http-missing-security-headers:referrer-policy] [http] [info] https://10.10.20.10
+[http-missing-security-headers:cross-origin-embedder-policy] [http] [info] https://10.10.20.10
+[http-missing-security-headers:cross-origin-resource-policy] [http] [info] https://10.10.20.10
+[http-missing-security-headers:content-security-policy] [http] [info] https://10.10.20.10
+[http-missing-security-headers:permissions-policy] [http] [info] https://10.10.20.10
+[http-missing-security-headers:cross-origin-opener-policy] [http] [info] https://10.10.20.10
+[INF] Skipped 10.10.20.10:6080 from target list as found unresponsive permanently: cause="port closed or filtered" address=10.10.20.10:6080 chain="connection refused; got err while executing https://10.10.20.10:6080/vnc.html"
+[INF] Skipped 10.10.10.10:6080 from target list as found unresponsive permanently: cause="port closed or filtered" address=10.10.10.10:6080 chain="connection refused; got err while executing http://10.10.10.10:6080/vnc.html"
+[INF] Skipped 10.10.10.10:9091 from target list as found unresponsive permanently: cause="port closed or filtered" address=10.10.10.10:9091 chain="connection refused; got err while executing http://10.10.10.10:9091/healthz"
+[INF] Skipped 10.10.10.10:9001 from target list as found unresponsive permanently: cause="port closed or filtered" address=10.10.10.10:9001 chain="connection refused; got err while executing http://10.10.10.10:9001"
+[INF] Skipped 10.10.10.10:4040 from target list as found unresponsive permanently: cause="port closed or filtered" address=10.10.10.10:4040 chain="connection refused; got err while executing http://10.10.10.10:4040/jobs/"
+[INF] Skipped 10.10.20.10:4040 from target list as found unresponsive permanently: cause="port closed or filtered" address=10.10.20.10:4040 chain="connection refused; got err while executing http://10.10.20.10:4040/jobs/"
+[backup-directory-listing] [http] [low] http://10.10.20.10/backup/
+[backup-directory-listing] [http] [low] https://10.10.20.10/backup/
+[INF] Skipped 10.10.10.10:80 from target list as found unresponsive permanently: cause="port closed or filtered" address=10.10.10.10:80 chain="connection refused; got err while executing http://10.10.10.10:80/SMS_DP_SMSPKG$/Datalib"
+[tech-detect:nginx] [http] [info] http://10.10.10.10:8080
+[INF] Skipped 10.10.10.10:5814 from target list as found unresponsive permanently: Get "https://10.10.10.10:5814/autopass": cause="port closed or filtered" address=10.10.10.10:5814 chain="connection refused"
+[INF] Skipped 10.10.20.10:5814 from target list as found unresponsive permanently: Get "https://10.10.20.10:5814/autopass": cause="port closed or filtered" address=10.10.20.10:5814 chain="connection refused"
+[self-signed-ssl] [ssl] [low] 10.10.20.10:443
+[INF] Scan completed in 5m. 84 matches found.
+[INF] HTTP connections: 36447 total, 4202 new, 32245 reused (88.5%)

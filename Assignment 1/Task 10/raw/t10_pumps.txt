@@ -1,0 +1,5 @@
+A-baseline (no scan):   beats=180 missed=0 (0.0%) median_ms=151 p95_ms=152 max_ms=153
+A-scan_seconds 135
+A-unchanged pipeline:   beats=590 missed=142 (24.1%) median_ms=152 p95_ms=1002 max_ms=1004
+B-scan_seconds 44
+B-polite cadence:       beats=790 missed=0 (0.0%) median_ms=151 p95_ms=152 max_ms=155

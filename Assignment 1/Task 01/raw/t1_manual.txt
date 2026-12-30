@@ -1,0 +1,104 @@
+=== linux: listening services
+udp 0.0.0.0:161 users:(("snmpd",pid=31556,fd=7))
+tcp 0.0.0.0:22 users:(("sshd",pid=31550,fd=3))
+tcp 0.0.0.0:21 users:(("vsftpd",pid=32217,fd=3))
+tcp 0.0.0.0:199 users:(("snmpd",pid=31556,fd=8))
+tcp 0.0.0.0:8080 users:(("nginx",pid=32216,fd=6),("nginx",pid=31552,fd=6))
+=== winfs: listening services
+udp 10.10.10.255:137 users:(("nmbd",pid=32293,fd=17))
+udp 10.10.10.20:137 users:(("nmbd",pid=32293,fd=16))
+udp 0.0.0.0:137 users:(("nmbd",pid=32293,fd=14))
+udp 10.10.10.255:138 users:(("nmbd",pid=32293,fd=19))
+udp 10.10.10.20:138 users:(("nmbd",pid=32293,fd=18))
+udp 0.0.0.0:138 users:(("nmbd",pid=32293,fd=15))
+tcp 0.0.0.0:445 users:(("smbd",pid=31563,fd=29))
+tcp 0.0.0.0:139 users:(("smbd",pid=31563,fd=30))
+=== dnsfs: listening services
+udp 10.10.20.20:53 users:(("named",pid=31573,fd=38))
+udp 10.10.20.20:53 users:(("named",pid=31573,fd=39))
+udp 127.0.0.1:53 users:(("named",pid=31573,fd=32))
+udp 127.0.0.1:53 users:(("named",pid=31573,fd=33))
+tcp 127.0.0.1:53 users:(("named",pid=31573,fd=34))
+tcp 127.0.0.1:53 users:(("named",pid=31573,fd=35))
+tcp 127.0.0.1:953 users:(("named",pid=31573,fd=42))
+tcp 127.0.0.1:953 users:(("named",pid=31573,fd=43))
+tcp 10.10.20.20:53 users:(("named",pid=31573,fd=40))
+tcp 10.10.20.20:53 users:(("named",pid=31573,fd=41))
+=== portal: listening services
+tcp 0.0.0.0:80 users:(("apache2",pid=31804,fd=3),("apache2",pid=31719,fd=3),("apache2",pid=31718,fd=3),("apache2",pid=31717,fd=3),("apache2",pid=31716,fd=3),("apache2",pid=31715,fd=3),("apache2",pid=31713,fd=3))
+tcp 0.0.0.0:443 users:(("apache2",pid=31804,fd=4),("apache2",pid=31719,fd=4),("apache2",pid=31718,fd=4),("apache2",pid=31717,fd=4),("apache2",pid=31716,fd=4),("apache2",pid=31715,fd=4),("apache2",pid=31713,fd=4))
+=== linux: ftp config
+listen=YES
+anonymous_enable=YES
+local_enable=YES
+anon_root=/opt/lab/srv/ftp
+ftpd_banner=SentryCare FTP (vsFTPd 3.0.5)
+secure_chroot_dir=/var/run/vsftpd/empty
+seccomp_sandbox=NO
+/opt/lab/srv/ftp:
+total 4
+drwxr-xr-x 2 root root 4096 Dec 30 22:01 pub
+
+/opt/lab/srv/ftp/pub:
+total 4
+-rw-r--r-- 1 root root 65 Dec 30 22:02 patients.csv
+=== linux: ssh config
+Port 22
+PermitRootLogin yes
+PasswordAuthentication yes
+UsePAM yes
+PidFile /opt/lab/srv/sshd.pid
+=== linux: web server version
+nginx version: nginx/1.14.0
+=== winfs: share config
+[global]
+ netbios name = WINFS01
+ workgroup = SENTRYCARE
+ server string = Hospital File Server
+ map to guest = Bad User
+ server signing = disabled
+ private dir = /opt/lab/srv/smbw/priv
+ lock directory = /opt/lab/srv/smbw/lock
+ state directory = /opt/lab/srv/smbw/state
+ cache directory = /opt/lab/srv/smbw/cache
+ pid directory = /opt/lab/srv/smbw/pid
+ log file = /opt/lab/srv/smbw/log
+[records]
+ path = /opt/lab/srv/smb/records
+ guest ok = yes
+ read only = yes
+=== dnsfs: named.conf
+options { directory "/opt/lab/srv/bind"; listen-on { any; }; allow-query { any; }; recursion no;
+          pid-file "/opt/lab/srv/bind/named.pid"; session-keyfile "/opt/lab/srv/bind/session.key"; version "9.18"; };
+zone "sentrycare.lab" { type master; file "/opt/lab/srv/bind/db.sentrycare"; allow-transfer { any; }; };
+=== portal: web root
+/opt/lab/srv/www
+/opt/lab/srv/www/team.html
+/opt/lab/srv/www/search.php
+/opt/lab/srv/www/index.php
+/opt/lab/srv/www/report.php
+/opt/lab/srv/www/init.php
+/opt/lab/srv/www/book.php
+/opt/lab/srv/www/login.php
+/opt/lab/srv/www/backup
+/opt/lab/srv/www/backup/db.sql
+/opt/lab/srv/www/docs
+/opt/lab/srv/www/docs/visiting-hours.pdf
+=== portal: source
+<?php session_start(); $msg='';
+if($_SERVER['REQUEST_METHOD']=='POST'){ $d=new SQLite3('/opt/lab/srv/portal.db');
+ // G7: SQL injection - input concatenated into query
+ $r=@$d->querySingle("SELECT id FROM users WHERE u='".$_POST['u']."' AND p='".$_POST['p']."'");
+ if($r){$_SESSION['uid']=$r; header('Location: report.php?id=1'); exit;} $msg='Invalid login';}
+?><h2>Patient login</h2><form method="post">User <input name="u"> Password <input name="p" type="password"> <button>Login</button></form><p><?=$msg?></p>
+<?php session_start(); if(empty($_SESSION['uid'])){header('Location: login.php');exit;}
+$d=new SQLite3('/opt/lab/srv/portal.db');
+// G8: IDOR - no check that the report belongs to the logged-in patient
+echo "<h2>Medical report</h2><p>Logged in as user ".(int)$_SESSION['uid']."</p><p>".$d->querySingle("SELECT body FROM reports WHERE id=".(int)($_GET['id']??1))."</p>";
+<h2>Find a doctor</h2><p>Results for: <?=$_GET['q']??'' /* G12: reflected XSS */ ?></p>
+<?php $m='';
+if($_SERVER['REQUEST_METHOD']=='POST'){ $d=new SQLite3('/opt/lab/srv/portal.db');
+ // G10: business logic - past dates and negative fees are accepted
+ $s=$d->prepare('INSERT INTO appt(d,fee) VALUES(:d,:f)'); $s->bindValue(':d',$_POST['date']??''); $s->bindValue(':f',(int)($_POST['fee']??500)); $s->execute();
+ $m='Appointment CONFIRMED for '.htmlspecialchars($_POST['date']??'').' fee Rs.'.(int)($_POST['fee']??500);}
+?><h2>Book appointment</h2><form method="post">Date <input name="date" type="date"> <input type="hidden" name="fee" value="500"> <button>Book</button></form><p><?=$m?></p>

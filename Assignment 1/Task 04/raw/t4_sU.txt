@@ -1,0 +1,64 @@
+# Nmap 7.94SVN scan initiated Wed Dec 30 22:06:03 2026 as: nmap -sU -p 53,67,69,123,137,138,161,500,1900,5353 --reason -oN /opt/lab/report/raw/t4_sU.txt 10.10.10.10 10.10.10.20 10.10.20.10 10.10.20.20
+Nmap scan report for 10.10.10.10
+Host is up, received arp-response (0.00015s latency).
+
+PORT     STATE         SERVICE     REASON
+53/udp   closed        domain      port-unreach ttl 64
+67/udp   closed        dhcps       port-unreach ttl 64
+69/udp   closed        tftp        port-unreach ttl 64
+123/udp  open|filtered ntp         no-response
+137/udp  closed        netbios-ns  port-unreach ttl 64
+138/udp  closed        netbios-dgm port-unreach ttl 64
+161/udp  open          snmp        udp-response ttl 64
+500/udp  open|filtered isakmp      no-response
+1900/udp closed        upnp        port-unreach ttl 64
+5353/udp closed        zeroconf    port-unreach ttl 64
+MAC Address: 82:DE:B7:0A:37:A6 (Unknown)
+
+Nmap scan report for 10.10.10.20
+Host is up, received arp-response (0.000051s latency).
+
+PORT     STATE         SERVICE     REASON
+53/udp   closed        domain      port-unreach ttl 64
+67/udp   closed        dhcps       port-unreach ttl 64
+69/udp   closed        tftp        port-unreach ttl 64
+123/udp  closed        ntp         port-unreach ttl 64
+137/udp  open          netbios-ns  udp-response ttl 64
+138/udp  open|filtered netbios-dgm no-response
+161/udp  closed        snmp        port-unreach ttl 64
+500/udp  open|filtered isakmp      no-response
+1900/udp closed        upnp        port-unreach ttl 64
+5353/udp closed        zeroconf    port-unreach ttl 64
+MAC Address: 62:6F:24:EF:4B:0D (Unknown)
+
+Nmap scan report for 10.10.20.10
+Host is up, received echo-reply ttl 63 (0.000063s latency).
+
+PORT     STATE         SERVICE     REASON
+53/udp   open|filtered domain      no-response
+67/udp   closed        dhcps       port-unreach ttl 63
+69/udp   closed        tftp        port-unreach ttl 63
+123/udp  closed        ntp         port-unreach ttl 63
+137/udp  closed        netbios-ns  port-unreach ttl 63
+138/udp  closed        netbios-dgm port-unreach ttl 63
+161/udp  closed        snmp        port-unreach ttl 63
+500/udp  open|filtered isakmp      no-response
+1900/udp closed        upnp        port-unreach ttl 63
+5353/udp closed        zeroconf    port-unreach ttl 63
+
+Nmap scan report for 10.10.20.20
+Host is up, received echo-reply ttl 63 (0.00012s latency).
+
+PORT     STATE         SERVICE     REASON
+53/udp   open          domain      udp-response ttl 63
+67/udp   closed        dhcps       port-unreach ttl 63
+69/udp   closed        tftp        port-unreach ttl 63
+123/udp  open|filtered ntp         no-response
+137/udp  closed        netbios-ns  port-unreach ttl 63
+138/udp  closed        netbios-dgm port-unreach ttl 63
+161/udp  closed        snmp        port-unreach ttl 63
+500/udp  open|filtered isakmp      no-response
+1900/udp closed        upnp        port-unreach ttl 63
+5353/udp closed        zeroconf    port-unreach ttl 63
+
+# Nmap done at Wed Dec 30 22:06:40 2026 -- 4 IP addresses (4 hosts up) scanned in 37.12 seconds

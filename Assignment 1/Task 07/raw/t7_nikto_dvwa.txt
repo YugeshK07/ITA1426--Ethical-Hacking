@@ -1,0 +1,31 @@
+- Nikto v2.1.5
+---------------------------------------------------------------------------
++ ERROR: Host maximum execution time of 100 seconds reached
++ Target IP:          10.10.20.10
++ Target Hostname:    10.10.20.10
++ Target Port:        80
++ Start Time:         2026-12-30 22:44:57 (GMT5.5)
+---------------------------------------------------------------------------
++ Server: Apache/2.4.58 (Ubuntu)
++ The anti-clickjacking X-Frame-Options header is not present.
++ Cookie security created without the httponly flag
++ Cookie PHPSESSID created without the httponly flag
++ Root page / redirects to: login.php
++ No CGI Directories found (use '-C all' to force check all possible dirs)
++ Server leaks inodes via ETags, header found with file /dvwa/robots.txt, fields: 0x19 0x663dc7014f8b1 
++ File/dir '/' in robots.txt returned a non-forbidden or redirect HTTP code (302)
++ "robots.txt" contains 1 entry which should be manually viewed.
++ Allowed HTTP Methods: POST, OPTIONS, HEAD, GET 
++ OSVDB-3268: /dvwa/config/: Directory indexing found.
++ /dvwa/config/: Configuration information may be available remotely.
++ OSVDB-3268: /dvwa/tests/: Directory indexing found.
++ OSVDB-3092: /dvwa/tests/: This might be interesting...
++ OSVDB-3268: /dvwa/database/: Directory indexing found.
++ OSVDB-3093: /dvwa/database/: Databases? Really??
++ OSVDB-3268: /dvwa/docs/: Directory indexing found.
++ /dvwa/login.php: Admin login page/section found.
++ OSVDB-3092: /dvwa/.git/index: Git Index file may contain directory listing information.
++ 6544 items checked: 0 error(s) and 16 item(s) reported on remote host
++ End Time:           2026-12-30 22:45:02 (GMT5.5) (5 seconds)
+---------------------------------------------------------------------------
++ 1 host(s) tested

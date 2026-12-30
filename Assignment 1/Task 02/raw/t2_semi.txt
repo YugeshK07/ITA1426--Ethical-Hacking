@@ -1,0 +1,22 @@
+[22:03:05.862] $ single page load
+HTTP/1.1 200 OK
+Date: Wed, 30 Dec 2026 16:33:05 GMT
+Server: Apache/2.4.58 (Ubuntu)
+Vary: Accept-Encoding
+Content-Length: 264
+Content-Type: text/html; charset=UTF-8
+
+<!doctype html><title>SentryCare Patient Portal</title><h1>SentryCare Patient Portal (LAB)</h1>
+<p><a href="login.php">Login</a> | <a href="search.php?q=cardiology">Find a doctor</a> | <a href="book.php">Book appointment</a> | <a href="team.html">Our team</a></p>
+[22:03:05.896] $ page: team.html
+<h2>Our team (fictional persona)</h2><ul><li>Dr. Priya Raman - Medical Superintendent - dr.priya@sentrycare.lab</li>
+<li>Arun Kumar - IT Administrator - it.admin@sentrycare.lab</li><li>Lakshmi S - HR - hr@sentrycare.lab</li></ul>
+<p><a href="docs/visiting-hours.pdf">Visiting hours (PDF)</a></p><!-- TODO remove /backup/ before go-live -->
+[22:03:05.908] $ TLS certificate
+subject=CN = portal.sentrycare.lab
+issuer=CN = portal.sentrycare.lab
+notBefore=Dec 30 16:32:26 2026 GMT
+notAfter=Jan 29 16:32:26 2027 GMT
+--- target web log after semi-passive
+--- web log entry produced by one semi-passive page load (re-run with logging enabled)
+10.10.10.5 - - [30/Dec/2026:23:34:59 +0530] "GET / HTTP/1.1" 200 436 "-" "curl/8.5.0"

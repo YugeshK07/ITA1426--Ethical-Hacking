@@ -1,0 +1,11 @@
+# Nmap 7.94SVN scan initiated Wed Dec 30 22:18:09 2026 as: nmap -sS -T3 -p 1-200 -oN /opt/lab/report/raw/t4_T3.txt 10.10.10.10
+Nmap scan report for 10.10.10.10
+Host is up (0.0000010s latency).
+Not shown: 197 closed tcp ports (reset)
+PORT    STATE SERVICE
+21/tcp  open  ftp
+22/tcp  open  ssh
+199/tcp open  smux
+MAC Address: 82:DE:B7:0A:37:A6 (Unknown)
+
+# Nmap done at Wed Dec 30 22:18:22 2026 -- 1 IP address (1 host up) scanned in 13.16 seconds

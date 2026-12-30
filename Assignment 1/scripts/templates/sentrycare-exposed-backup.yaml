@@ -1,0 +1,13 @@
+id: sentrycare-exposed-backup
+info:
+  name: SentryCare portal database backup exposed
+  author: k-yugesh
+  severity: high
+  description: /backup/db.sql is downloadable without authentication.
+http:
+  - method: GET
+    path: ["{{BaseURL}}/backup/db.sql"]
+    matchers-condition: and
+    matchers:
+      - {type: status, status: [200]}
+      - {type: word, words: ["INSERT INTO users"]}

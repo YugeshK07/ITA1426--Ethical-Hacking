@@ -1,0 +1,32 @@
+[waf-detect:apachegeneric] [http] [info] http://10.10.20.10
+[waf-detect:apachegeneric] [http] [info] https://10.10.20.10
+[waf-detect:nginxgeneric] [http] [info] http://10.10.10.10:8080
+[ftp-weak-credentials] [tcp] [high] 10.10.10.10:21 [password="password",username="ftp"]
+[ftp-anonymous-login] [tcp] [medium] 10.10.10.10:21 [password="ftp",username="ftp"]
+[ftp-anonymous-login] [tcp] [medium] 10.10.10.10:21 [password="test@example.com",username="ftp"]
+[ftp-anonymous-login] [tcp] [medium] 10.10.10.10:21 [password="guest@",username="anonymous"]
+[ftp-anonymous-login] [tcp] [medium] 10.10.10.10:21 [password="guest@",username="ftp"]
+[ftp-anonymous-login] [tcp] [medium] 10.10.10.10:21 [password="anonymous@",username="ftp"]
+[ftp-anonymous-login] [tcp] [medium] 10.10.10.10:21 [password="anonymous",username="ftp"]
+[ftp-anonymous-login] [tcp] [medium] 10.10.10.10:21 [password="anonymous",username="anonymous"]
+[ftp-anonymous-login] [tcp] [medium] 10.10.10.10:21 [password="test@example.com",username="anonymous"]
+[ftp-anonymous-login] [tcp] [medium] 10.10.10.10:21 [password="anonymous@",username="anonymous"]
+[ftp-weak-credentials] [tcp] [high] 10.10.10.10:21 [password="default",username="ftp"]
+[ftp-weak-credentials] [tcp] [high] 10.10.10.10:21 [password="toor",username="ftp"]
+[ftp-weak-credentials] [tcp] [high] 10.10.10.10:21 [password="guest",username="ftp"]
+[ftp-weak-credentials] [tcp] [high] 10.10.10.10:21 [password="nas",username="ftp"]
+[ftp-anonymous-login] [tcp] [medium] 10.10.10.10:21 [password="ftp",username="anonymous"]
+[ftp-weak-credentials] [tcp] [high] 10.10.10.10:21 [password="123456",username="ftp"]
+[ftp-weak-credentials] [tcp] [high] 10.10.10.10:21 [password="stingray",username="ftp"]
+[ftp-weak-credentials] [tcp] [high] 10.10.10.10:21 [password="pass1",username="ftp"]
+[ftp-detect] [tcp] [info] 10.10.10.10:21
+[vsftpd-detect:version] [tcp] [info] 10.10.10.10:21 ["3.0.5"]
+[openssh-detect] [tcp] [info] 10.10.10.10:22 ["SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.20"]
+[tls-version] [ssl] [info] 10.10.20.10:443 ["tls12"]
+[tls-version] [ssl] [info] 10.10.20.10:443 ["tls13"]
+[tech-detect:nginx] [http] [info] http://10.10.10.10:8080
+[nginx-eol:version] [http] [info] http://10.10.10.10:8080 ["1.14.0"]
+[apache-detect] [http] [info] https://10.10.20.10 ["Apache/2.4.58 (Ubuntu)"]
+[apache-detect] [http] [info] http://10.10.20.10 ["Apache/2.4.58 (Ubuntu)"]
+[nginx-version] [http] [info] http://10.10.10.10:8080 ["nginx/1.14.0"]
+[self-signed-ssl] [ssl] [low] 10.10.20.10:443

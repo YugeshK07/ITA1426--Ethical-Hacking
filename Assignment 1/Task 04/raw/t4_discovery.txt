@@ -1,0 +1,19 @@
+# Nmap 7.94SVN scan initiated Wed Dec 30 22:04:21 2026 as: nmap -sn -oN /opt/lab/report/raw/t4_discovery.txt 10.10.10.0/24 10.10.20.0/24
+Nmap scan report for 10.10.10.1
+Host is up (0.000056s latency).
+MAC Address: 12:FF:E9:8B:E7:A2 (Unknown)
+Nmap scan report for 10.10.10.10
+Host is up (0.0000050s latency).
+MAC Address: 82:DE:B7:0A:37:A6 (Unknown)
+Nmap scan report for 10.10.10.20
+Host is up (0.000083s latency).
+MAC Address: 62:6F:24:EF:4B:0D (Unknown)
+Nmap scan report for 10.10.10.5
+Host is up.
+Nmap scan report for 10.10.20.1
+Host is up (0.00041s latency).
+Nmap scan report for 10.10.20.10
+Host is up (0.000012s latency).
+Nmap scan report for 10.10.20.20
+Host is up (0.000071s latency).
+# Nmap done at Wed Dec 30 22:05:06 2026 -- 512 IP addresses (7 hosts up) scanned in 45.00 seconds

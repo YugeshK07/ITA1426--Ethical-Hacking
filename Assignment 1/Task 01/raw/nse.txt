@@ -1,0 +1,55 @@
+# Nmap 7.94SVN scan initiated Wed Dec 30 23:41:13 2026 as: nmap -p 21,22,53,139,445,8080 --script ftp-anon,smb2-security-mode,smb-enum-shares,dns-zone-transfer --script-args dns-zone-transfer.domain=sentrycare.lab -iL /opt/lab/report/raw/pipeline/hosts.txt -oN /opt/lab/report/raw/pipeline/nse.txt
+Nmap scan report for 10.10.10.10
+Host is up (0.000019s latency).
+
+PORT     STATE  SERVICE
+21/tcp   open   ftp
+| ftp-anon: Anonymous FTP login allowed (FTP code 230)
+|_drwxr-xr-x    2 0        0            4096 Dec 30 16:31 pub
+22/tcp   open   ssh
+53/tcp   closed domain
+139/tcp  closed netbios-ssn
+445/tcp  closed microsoft-ds
+8080/tcp open   http-proxy
+MAC Address: 82:DE:B7:0A:37:A6 (Unknown)
+
+Nmap scan report for 10.10.10.20
+Host is up (0.000043s latency).
+
+PORT     STATE  SERVICE
+21/tcp   closed ftp
+22/tcp   closed ssh
+53/tcp   closed domain
+139/tcp  open   netbios-ssn
+445/tcp  open   microsoft-ds
+8080/tcp closed http-proxy
+MAC Address: 62:6F:24:EF:4B:0D (Unknown)
+
+Host script results:
+| smb2-security-mode: 
+|   3:1:1: 
+|_    Message signing enabled but not required
+
+Nmap scan report for 10.10.20.10
+Host is up (0.0000070s latency).
+
+PORT     STATE  SERVICE
+21/tcp   closed ftp
+22/tcp   closed ssh
+53/tcp   closed domain
+139/tcp  closed netbios-ssn
+445/tcp  closed microsoft-ds
+8080/tcp closed http-proxy
+
+Nmap scan report for 10.10.20.20
+Host is up (0.000051s latency).
+
+PORT     STATE  SERVICE
+21/tcp   closed ftp
+22/tcp   closed ssh
+53/tcp   open   domain
+139/tcp  closed netbios-ssn
+445/tcp  closed microsoft-ds
+8080/tcp closed http-proxy
+
+# Nmap done at Wed Dec 30 23:41:43 2026 -- 4 IP addresses (4 hosts up) scanned in 30.37 seconds
